@@ -1,0 +1,78 @@
+name: Mittagsmenüs aktualisieren
+
+# Liest die Karten der Lokale (scripts/mittag.py) und veröffentlicht menus.json nur bei Änderung.
+# GitHubs Zeitplan startet oft verspätet; deshalb mehrere Termine an Werktagen.
+
+on:
+  schedule:
+    - cron: '17 5-15 * * 1-5'
+    - cron: '17 9,15 * * 0'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/**'
+      - 'kantine.txt'
+      - 'requirements.txt'
+      - '.github/workflows/mittag.yml'
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: mittag
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Abhängigkeiten installieren
+        run: pip install -r requirements.txt
+      - name: Tests
+        run: cd scripts && python -m unittest discover -p 'test_*.py'
+      - name: Karten lesen
+        run: python scripts/mittag.py
+      - name: Nur bei Änderung veröffentlichen
+        shell: bash
+        run: |
+          set -euo pipefail
+          git add menus.json
+          if git diff --cached --quiet; then
+            echo "Keine Änderung"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp menus.json "$RUNNER_TEMP/menus.json"
+          for attempt in 1 2 3 4 5; do
+            git commit -q -m "Mittagsmenüs $(TZ=Europe/Vienna date '+%F %H:%M')"
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            git fetch origin main
+            git reset -q --hard origin/main
+            cp "$RUNNER_TEMP/menus.json" menus.json
+            git add menus.json
+            if git diff --cached --quiet; then
+              exit 0
+            fi
+          done
+          echo "::warning::menus.json konnte nicht veröffentlicht werden"
+          exit 1
+      - name: Störungen melden
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: python scripts/meldungen.py
