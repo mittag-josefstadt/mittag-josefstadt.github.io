@@ -84,7 +84,7 @@
 <body>
 <div class="page">
   <header class="hero leaf-hero" role="img" aria-label="Grüner Blätterrand auf hellem Hintergrund">
-    <h1 class="hero-title">ÖHV Mittagsmenüs<small>Kantine und 14 Lokale mit Mittagsmenü · Weihnachtsgeschenk der STI</small></h1>
+    <h1 class="hero-title">ÖHV Mittagsmenüs<small>Kantine und 14 Lokale mit Mittagsmenü · Weihnachtsgeschenk der STI · Erstellt mit KI</small></h1>
     <div class="leaf-band"></div>
   </header>
   <section class="toolbar" aria-label="Navigation">
@@ -120,7 +120,7 @@ async function start() {
   }
   const others = DATA.restaurants.filter(r => r.id !== 'kantine').length;
   const sub = document.querySelector('.hero-title small');
-  if (sub) sub.textContent = (DATA.restaurants.some(r => r.id === 'kantine') ? `Kantine und ${others} Lokale mit Mittagsmenü` : `${others} Lokale mit Mittagsmenü`) + ' · Weihnachtsgeschenk der STI';
+  if (sub) sub.textContent = (DATA.restaurants.some(r => r.id === 'kantine') ? `Kantine und ${others} Lokale mit Mittagsmenü` : `${others} Lokale mit Mittagsmenü`) + ' · Weihnachtsgeschenk der STI · Erstellt mit KI';
   const stamp = DATA.updatedAt ? new Date(DATA.updatedAt).toLocaleString('de-AT', {timeZone: 'Europe/Vienna', day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit'}) : '';
   if (stamp) document.getElementById('stamp').textContent = 'Stand: ' + stamp + ' · Menüs von den Webseiten der Lokale';
 const WEEKDAYS = ['Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag'];
