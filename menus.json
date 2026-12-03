@@ -674,6 +674,12 @@
     ],
     "2026-12-03": [
      {
+      "name": "Hühnerspieß dazu Spaghetti Verdura",
+      "price": 14.9,
+      "included_soup": "Tagessuppe",
+      "description": "Mittagsmenü"
+     },
+     {
       "name": "Gnocchi in pikanter Tomatensauce mit Rucola und Grana",
       "price": 13.9,
       "description": "Wochenkarte"
@@ -2592,5 +2598,5 @@
    }
   }
  ],
- "updatedAt": "2026-12-03T09:55:29+01:00"
+ "updatedAt": "2026-12-03T11:42:12+01:00"
 }
