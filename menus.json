@@ -339,14 +339,6 @@
     ],
     "2026-12-02": [
      {
-      "name": "Steinpilzcremesuppe mit Joseph Brot",
-      "price": 4.3
-     },
-     {
-      "name": "Faschierter Braten mit Erdäpfelpüree & Rote-Rüben-Salat",
-      "price": 8.5
-     },
-     {
       "name": "Wildschweinragout mit Spätzle",
       "price": 8.9
      },
@@ -355,8 +347,8 @@
       "price": 7.6
      },
      {
-      "name": "Schinkenfleckerl mit Eisbergsalat",
-      "price": 7.6
+      "name": "Heurigenstelze mit Krautsalat",
+      "price": 10.3
      },
      {
       "name": "Topfen-Marillen-Strudel",
@@ -2600,5 +2592,5 @@
    }
   }
  ],
- "updatedAt": "2026-12-02T11:07:19+01:00"
+ "updatedAt": "2026-12-03T09:55:29+01:00"
 }
