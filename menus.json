@@ -371,16 +371,16 @@
     ],
     "2026-12-04": [
      {
-      "name": "Ganslsuppe",
-      "price": 4.5
-     },
-     {
       "name": "Gebackenes Hühnerschnitzel mit Erdäpfelsalat",
       "price": 6.5
      },
      {
-      "name": "Gebackener Kabeljau mit Sauce Tartare & Petersilerdäpfel",
-      "price": 9.9
+      "name": "Heurigenstelze mit Krautsalat",
+      "price": 10.3
+     },
+     {
+      "name": "Krenfleisch mit Petersilerdäpfel",
+      "price": 8.9
      },
      {
       "name": "Topfenstrudel mit Vanillesauce",
@@ -416,12 +416,12 @@
       "description": "Mittagsmenü · Vorspeise (Tagessuppe oder Salat) + 2,50 €"
      },
      {
-      "name": "Zucchini-Quinoa-Laibchen auf Rote Rüben-Salat mit Feta",
+      "name": "Kürbis-Teigtaschen in Paprika-Rahm-Sauce (vegan)",
       "price": 11.9,
       "description": "Wochenteller I"
      },
      {
-      "name": "Schweinsbraten mit Sauerkraut und Serviettenknödel",
+      "name": "Schweinsbraten mit Braterdäopfeln",
       "price": 12.9,
       "description": "Wochenteller II"
      },
@@ -438,12 +438,12 @@
       "description": "Mittagsmenü · Vorspeise (Tagessuppe oder Salat) + 2,50 €"
      },
      {
-      "name": "Zucchini-Quinoa-Laibchen auf Rote Rüben-Salat mit Feta",
+      "name": "Kürbis-Teigtaschen in Paprika-Rahm-Sauce (vegan)",
       "price": 11.9,
       "description": "Wochenteller I"
      },
      {
-      "name": "Schweinsbraten mit Sauerkraut und Serviettenknödel",
+      "name": "Schweinsbraten mit Braterdäopfeln",
       "price": 12.9,
       "description": "Wochenteller II"
      },
@@ -461,12 +461,12 @@
       "description": "Mittagsmenü · Vorspeise (Tagessuppe oder Salat) + 2,50 €"
      },
      {
-      "name": "Zucchini-Quinoa-Laibchen auf Rote Rüben-Salat mit Feta",
+      "name": "Kürbis-Teigtaschen in Paprika-Rahm-Sauce (vegan)",
       "price": 11.9,
       "description": "Wochenteller I"
      },
      {
-      "name": "Schweinsbraten mit Sauerkraut und Serviettenknödel",
+      "name": "Schweinsbraten mit Braterdäopfeln",
       "price": 12.9,
       "description": "Wochenteller II"
      },
@@ -553,8 +553,8 @@
     ]
    },
    "import": {
-    "state": "ok",
-    "message": ""
+    "state": "not_published",
+    "message": "froemmel's zeigt eine andere Woche"
    }
   },
   {
@@ -694,6 +694,12 @@
      }
     ],
     "2026-12-04": [
+     {
+      "name": "Tilapiafilets in Parmesan-Kruste dazu Gemüse-Curryreis",
+      "price": 17.9,
+      "included_soup": "Tagessuppe",
+      "description": "Mittagsmenü"
+     },
      {
       "name": "Gnocchi in pikanter Tomatensauce mit Rucola und Grana",
       "price": 13.9,
@@ -2586,5 +2592,5 @@
    }
   }
  ],
- "updatedAt": "2026-12-04T07:59:12+01:00"
+ "updatedAt": "2026-12-04T16:59:53+01:00"
 }
