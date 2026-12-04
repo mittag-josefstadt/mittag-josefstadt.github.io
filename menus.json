@@ -361,24 +361,12 @@
       "price": 4.3
      },
      {
-      "name": "Rindsgeschnetzeltes Stroganoff mit Erdäpfelrösti",
-      "price": 9.1
+      "name": "Wildschweinragout mit Spätzle",
+      "price": 8.9
      },
      {
       "name": "Krenfleisch mit Petersilerdäpfel",
       "price": 8.9
-     },
-     {
-      "name": "Kalbsbratwürstel mit Erdäpfelpüree & Eisbergsalat",
-      "price": 7.5
-     },
-     {
-      "name": "Kümmelbraten mit Gabelkraut & Serviettenknödel",
-      "price": 7.9
-     },
-     {
-      "name": "Topfen-Marillen-Strudel",
-      "price": 3.6
      }
     ],
     "2026-12-04": [
@@ -2598,5 +2586,5 @@
    }
   }
  ],
- "updatedAt": "2026-12-03T11:42:12+01:00"
+ "updatedAt": "2026-12-04T07:59:12+01:00"
 }
