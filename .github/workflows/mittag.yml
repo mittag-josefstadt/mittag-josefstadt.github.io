@@ -15,7 +15,7 @@ on:
       - 'kantine.txt'
       - 'requirements.txt'
       - '.github/workflows/mittag.yml'
-      - 'index.html'
+      - 'app.html'
       - 'impressum.html'
       - 'worker/**'
 

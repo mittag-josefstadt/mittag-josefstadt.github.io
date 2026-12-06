@@ -1,0 +1,13 @@
+# GitHub Pages (alte Adresse) zeigt nur noch die Weiterleitung (index.html, 404.html).
+# Die Seite selbst läuft mit Passwort als Cloudflare-Worker; ihre Dateien werden hier nicht veröffentlicht.
+exclude:
+  - app.html
+  - impressum.html
+  - menus.json
+  - streets.json
+  - kantine.txt
+  - blaetter.webp
+  - scripts
+  - worker
+  - README.md
+  - requirements.txt

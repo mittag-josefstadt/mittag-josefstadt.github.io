@@ -7,7 +7,9 @@ Seite (nur mit Passwort): https://mittag-josefstadt.marco-752.workers.dev
 
 ## So funktioniert es
 
-- `index.html` – die Seite. Sie lädt bei jedem Aufruf `menus.json`.
+- `app.html` – die Seite. Sie lädt bei jedem Aufruf `menus.json`.
+- `index.html`, `404.html`, `_config.yml` – die alte Adresse (GitHub Pages) leitet nur noch auf die neue weiter
+  und veröffentlicht keine Menüdateien mehr.
 - `scripts/mittag.py` – liest die Karten von den Webseiten der Lokale und schreibt `menus.json`.
   Läuft automatisch über GitHub Actions (`.github/workflows/mittag.yml`), an Werktagen dreimal am Vormittag.
   Abruf mit offener Kennung `mittag-josefstadt-bot/1.0`; verbietet die robots.txt einer Webseite den Abruf, wird das

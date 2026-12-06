@@ -20,7 +20,7 @@ API = "https://api.cloudflare.com/client/v4"
 # Modulname im Worker → (Datei, Art des Moduls)
 MODULES = {
     "worker.js": ("worker/worker.js", "application/javascript+module"),
-    "index.html": ("index.html", "text/plain"),
+    "index.html": ("app.html", "text/plain"),
     "impressum.html": ("impressum.html", "text/plain"),
     "menus.json.txt": ("menus.json", "text/plain"),
     "streets.json.txt": ("streets.json", "text/plain"),

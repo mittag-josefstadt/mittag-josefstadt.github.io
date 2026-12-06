@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Mittagsmenüs rund um die Lerchenfelder Straße (Wien 7. und 8. Bezirk) für die Seite index.html.
+"""Mittagsmenüs rund um die Lerchenfelder Straße (Wien 7. und 8. Bezirk) für die Seite app.html.
 
 Liest die Karten von den Webseiten der Lokale und schreibt menus.json, die die Seite bei jedem Aufruf lädt.
 
