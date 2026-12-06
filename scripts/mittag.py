@@ -894,6 +894,11 @@ def build(previous, monday, now, get=w.http_get):
                 extra = {"menuHint": hint, "menuHintState": hint_state}
             if identifier == "kantine" and KANTINE_INFO:
                 extra = {"dayNotes": dict(KANTINE_INFO)}
+        except w.NotAllowed as reason:  # robots.txt verbietet den Abruf: nichts umgehen, Lokal als nicht abrufbar zeigen
+            state, message, days = "not_allowed", str(reason), {}
+            notes = {day.isoformat(): "Nicht abrufbar – die Webseite des Lokals erlaubt keinen automatischen Abruf."
+                     for day in w.week_dates(monday)}
+            record = {key: record[key] for key in ("fingerprint", "first_seen", "changed") if key in record}
         except NotThisWeek as reason:
             state, message = "not_published", str(reason)
             days, notes = (old.get("days") or {}, old.get("emptyNotes") or {}) if same_week else ({}, {})

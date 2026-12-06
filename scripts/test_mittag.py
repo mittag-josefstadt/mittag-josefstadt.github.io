@@ -254,6 +254,41 @@ class Build(unittest.TestCase):
         again = self.run_build(first, now + timedelta(hours=1))
         self.assertEqual(again["updatedAt"], first["updatedAt"])
 
+    def test_robots_txt_forbids_a_page_then_the_place_is_shown_as_not_fetchable(self):
+        def get(url):
+            if url == wien.SOURCES["bombay"]:
+                raise wels.NotAllowed("Abruf laut robots.txt der Webseite nicht erlaubt")
+            return self.get(url)
+        original, self.get = self.get, get
+        try:
+            result = self.run_build(None, datetime(2026, 12, 2, 10, 0, tzinfo=wels.TZ))
+        finally:
+            self.get = original
+        bombay = next(r for r in result["restaurants"] if r["id"] == "bombay")
+        self.assertEqual(bombay["import"]["state"], "not_allowed")
+        self.assertFalse(any(bombay["days"].values()))
+        self.assertIn("Nicht abrufbar", bombay["emptyNotes"]["2026-12-02"])
+
+
+class Robots(unittest.TestCase):
+    def setUp(self):
+        wels._ROBOTS.clear()
+
+    def test_open_user_agent(self):
+        self.assertTrue(wels.USER_AGENT.startswith("mittag-josefstadt-bot/1.0 (+https://"))
+        self.assertNotIn("Mozilla", wels.USER_AGENT)
+
+    def test_rules_of_the_page_are_followed(self):
+        text = "User-agent: *\nDisallow: /intern/\n\nUser-agent: mittag-josefstadt-bot\nDisallow: /karte.pdf\n"
+        fetch = lambda url: (200, text)
+        self.assertTrue(wels.robots_allows("https://lokal.example/mittag", fetch))
+        self.assertFalse(wels.robots_allows("https://lokal.example/karte.pdf", fetch))
+
+    def test_missing_robots_txt_allows_and_server_error_stops(self):
+        self.assertTrue(wels.robots_allows("https://a.example/x", lambda url: (404, "")))
+        with self.assertRaises(ConnectionError):
+            wels.robots_allows("https://b.example/x", lambda url: (503, ""))
+
 
 if __name__ == "__main__":
     unittest.main()

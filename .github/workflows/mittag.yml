@@ -1,12 +1,12 @@
 name: Mittagsmenüs aktualisieren
 
-# Liest die Karten der Lokale (scripts/mittag.py) und veröffentlicht menus.json nur bei Änderung.
-# GitHubs Zeitplan startet oft verspätet; deshalb mehrere Termine an Werktagen.
+# Liest die Karten der Lokale (scripts/mittag.py), speichert menus.json bei Änderung im Repository und
+# veröffentlicht die Seite dann als Cloudflare-Worker mit Passwortschutz (scripts/deploy_worker.py).
+# Drei Läufe am Vormittag an Werktagen (UTC: 6, 8, 9 Uhr = Wien 7/9/10 Uhr im Winter, 8/10/11 Uhr im Sommer).
 
 on:
   schedule:
-    - cron: '17 5-15 * * 1-5'
-    - cron: '17 9,15 * * 0'
+    - cron: '17 6,8,9 * * 1-5'
   workflow_dispatch:
   push:
     branches: [main]
@@ -15,6 +15,9 @@ on:
       - 'kantine.txt'
       - 'requirements.txt'
       - '.github/workflows/mittag.yml'
+      - 'index.html'
+      - 'impressum.html'
+      - 'worker/**'
 
 permissions:
   contents: write
@@ -42,7 +45,8 @@ jobs:
         run: cd scripts && python -m unittest discover -p 'test_*.py'
       - name: Karten lesen
         run: python scripts/mittag.py
-      - name: Nur bei Änderung veröffentlichen
+      - name: Nur bei Änderung speichern
+        id: save
         shell: bash
         run: |
           set -euo pipefail
@@ -51,6 +55,7 @@ jobs:
             echo "Keine Änderung"
             exit 0
           fi
+          echo "changed=true" >> "$GITHUB_OUTPUT"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           cp menus.json "$RUNNER_TEMP/menus.json"
@@ -67,8 +72,14 @@ jobs:
               exit 0
             fi
           done
-          echo "::warning::menus.json konnte nicht veröffentlicht werden"
+          echo "::warning::menus.json konnte nicht gespeichert werden"
           exit 1
+      - name: Seite veröffentlichen (Cloudflare-Worker)
+        if: steps.save.outputs.changed == 'true' || github.event_name != 'schedule'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: python scripts/deploy_worker.py
       - name: Störungen melden
         if: always()
         continue-on-error: true

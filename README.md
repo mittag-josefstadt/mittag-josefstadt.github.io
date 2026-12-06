@@ -3,13 +3,20 @@
 Die Mittagsangebote der ÖHV Kantine und der Lokale im Umkreis von rund fünf Gehminuten – auf einer Seite,
 nach Wochentagen. Ein Weihnachtsgeschenk der Abteilung Strategie & Innovation (STI).
 
-Seite: https://mittag-josefstadt.github.io
+Seite (nur mit Passwort): https://mittag-josefstadt.marco-752.workers.dev
 
 ## So funktioniert es
 
 - `index.html` – die Seite. Sie lädt bei jedem Aufruf `menus.json`.
 - `scripts/mittag.py` – liest die Karten von den Webseiten der Lokale und schreibt `menus.json`.
-  Läuft automatisch über GitHub Actions (`.github/workflows/mittag.yml`), an Werktagen mehrmals täglich.
+  Läuft automatisch über GitHub Actions (`.github/workflows/mittag.yml`), an Werktagen dreimal am Vormittag.
+  Abruf mit offener Kennung `mittag-josefstadt-bot/1.0`; verbietet die robots.txt einer Webseite den Abruf, wird das
+  Lokal als „nicht abrufbar“ gezeigt.
+- `worker/worker.js` und `scripts/deploy_worker.py` – die Seite läuft als Cloudflare-Worker mit Passwortschutz.
+  Ohne Anmeldung wird keine Datei ausgeliefert; nach der Anmeldung gilt ein Anmelde-Cookie 90 Tage. Der Workflow
+  veröffentlicht nach jeder Änderung von `menus.json` neu. Dafür braucht das Repository die Secrets
+  `CLOUDFLARE_API_TOKEN` (Recht „Workers Scripts: Edit“) und `CLOUDFLARE_ACCOUNT_ID`. Passwort und Cookie-Schlüssel
+  liegen nur als Secrets beim Worker (`PASSWORD`, `COOKIE_KEY`), nie im Repository.
 - `kantine.txt` – Speiseplan der Kantine (Text aus dem internen Bestellsystem). Neue Wochen einfach unten anfügen.
 - `scripts/meldungen.py` – meldet Lokale, deren Karte nicht mehr gelesen werden kann, als Issue.
 

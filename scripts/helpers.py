@@ -6,11 +6,17 @@ from datetime import date, timedelta
 from zoneinfo import ZoneInfo
 
 TZ = ZoneInfo("Europe/Vienna")
-USER_AGENT = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36"
+BOT_NAME = "mittag-josefstadt-bot"
+CONTACT = "https://mittag-josefstadt.marco-752.workers.dev"
+USER_AGENT = f"{BOT_NAME}/1.0 (+{CONTACT})"
 
 
 class NotThisWeek(Exception):
     """Die Quelle ist erreichbar, zeigt aber (noch) nicht die gesuchte Woche."""
+
+
+class NotAllowed(Exception):
+    """Die robots.txt der Webseite verbietet den automatischen Abruf – dann wird nichts abgerufen."""
 
 
 def target_week(now):
@@ -64,8 +70,41 @@ def dish(name, price=None, **extra):
     return {"name": clean(name), "price": price, **{key: value for key, value in extra.items() if value}}
 
 
+_ROBOTS = {}
+
+
+def robots_allows(url, fetch=None):
+    """Prüft die robots.txt der Webseite (je Lauf einmal je Adresse) vor jedem Abruf.
+
+    Fehlt die Datei (4xx), ist der Abruf erlaubt; ist sie nicht erreichbar (5xx, Netzfehler), wird nichts abgerufen
+    (Fehler, der letzte Stand der Woche bleibt)."""
+    from urllib.parse import urlsplit
+    from urllib.robotparser import RobotFileParser
+    parts = urlsplit(url)
+    origin = f"{parts.scheme}://{parts.netloc}"
+    if origin not in _ROBOTS:
+        status, text = (fetch or _fetch_robots)(origin + "/robots.txt")
+        parser = RobotFileParser()
+        if 400 <= status < 500:
+            parser.parse([])
+        elif status >= 500:
+            raise ConnectionError(f"robots.txt nicht erreichbar (HTTP {status})")
+        else:
+            parser.parse(text.splitlines())
+        _ROBOTS[origin] = parser
+    return _ROBOTS[origin].can_fetch(BOT_NAME, url)
+
+
+def _fetch_robots(url):
+    import requests
+    response = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=20)
+    return response.status_code, response.text if response.ok else ""
+
+
 def http_get(url, max_bytes=12_000_000):
     import requests
+    if not robots_allows(url):
+        raise NotAllowed("Abruf laut robots.txt der Webseite nicht erlaubt")
     response = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=40)
     response.raise_for_status()
     if len(response.content) > max_bytes:
