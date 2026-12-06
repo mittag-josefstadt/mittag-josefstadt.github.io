@@ -32,7 +32,7 @@ METADATA = {
     "compatibility_date": "2025-01-01",
     "bindings": [
         # Bremse gegen Ausprobieren: höchstens 5 Anmeldeversuche je IP-Adresse und Minute.
-        {"type": "ratelimit", "name": "LOGIN_LIMIT", "namespace_id": "1946", "simple": {"limit": 5, "period": 60}},
+        {"type": "ratelimit", "name": "LOGIN_LIMIT", "namespace_id": "1001", "simple": {"limit": 5, "period": 60}},
     ],
     "keep_bindings": ["secret_text"],
 }
