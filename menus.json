@@ -76,15 +76,15 @@
    "days": {
     "2026-12-07": [
      {
-      "name": "Veganes Güvec: levantinisches Melanzani-Paprika-Gemüse in Tomatensauce, dazu Reis und Hummus",
+      "name": "Spinat-Emmentaler-Gnocchi garniert mit Rucola sowie Granat- und Pinienkernen",
       "price": 14.5,
-      "included_soup": "Gemüsecremesuppe",
+      "included_soup": "Tomatencremesuppe mit Mozzarella",
       "description": "Menü 1"
      },
      {
-      "name": "Gebackene Hühnerroulade mit Käse und Avocado, dazu Apfel-Kren-Sauce",
+      "name": "Hühnergyros Bowl mit gegrilltes Hühnerfleisch, Tzatziki, Cobansalat, Rotkrautsalat und Jasminreis garniert mit Wasabi-Mayo",
       "price": 15.5,
-      "included_soup": "Gemüsecremesuppe",
+      "included_soup": "Tomatencremesuppe mit Mozzarella",
       "description": "Menü 2"
      },
      {
@@ -116,15 +116,15 @@
     "2026-12-08": [],
     "2026-12-09": [
      {
-      "name": "Falafel mit Rote Rüben Hummus und Süßkartoffelpüree dazu Pitabrot",
+      "name": "Grüne Linsen-Melanzani-Auflauf überbacken mit veganem Käse dazu Reis und Avocado-Kidneybohnen-Dip",
       "price": 14.5,
-      "included_soup": "Sellerie-Krenn-Suppe",
+      "included_soup": "Süßkartoffel-Kürbis-Suppe",
       "description": "Menü 1"
      },
      {
-      "name": "\"Stefanirolle\": Faschierter Braten mit Gemüse dazu Kartoffeln",
-      "price": 16.5,
-      "included_soup": "Sellerie-Krenn-Suppe",
+      "name": "Huhn Stroganoff mit Pilzen dazu Reis",
+      "price": 15.5,
+      "included_soup": "Süßkartoffel-Kürbis-Suppe",
       "description": "Menü 2"
      },
      {
@@ -155,15 +155,15 @@
     ],
     "2026-12-10": [
      {
-      "name": "Süßkartoffel Dhal mit Kichererbsen und geröstetem Brokkoli dazu Basmatireis",
+      "name": "\"Sebzeli Sulu Fasulye\": Türkischer Fisolen-Gemüse-Eintopf dazu Reis und Joghurt",
       "price": 14.5,
-      "included_soup": "Fenchelcremesuppe",
+      "included_soup": "Zucchinicremesuppe",
       "description": "Menü 1"
      },
      {
-      "name": "Crispy Chicken Burger mit Salat, Tomaten und Zwiebeln dazu Pommes und Sour Cream Dip",
+      "name": "Hühnerschnitzel paniert mit Mandeln dazu Kartoffeln und Preiselbeersauce",
       "price": 15.5,
-      "included_soup": "Fenchelcremesuppe",
+      "included_soup": "Zucchinicremesuppe",
       "description": "Menü 2"
      },
      {
@@ -194,15 +194,15 @@
     ],
     "2026-12-11": [
      {
-      "name": "Süßkartoffel gefüllt mit Kidneybohnen, Mais und Cheddarkäse dazu Kräutersauce und Reis",
+      "name": "Kaspressknödel dazu Gurken-Joghurt-Dip und Blattsalat",
       "price": 14.5,
-      "included_soup": "Cremige Erbsen-Minze-Suppe",
+      "included_soup": "Marokkanische Gemüsesuppe",
       "description": "Menü 1"
      },
      {
-      "name": "Kentucky Fried Dorschfilet dazu würziges Kartoffel-Erbsen-Püree und Sauce Tatare",
+      "name": "Gebackenes Dorschfilet in Mohnpanier dazu Kartoffelsalat",
       "price": 16.9,
-      "included_soup": "Cremige Erbsen-Minze-Suppe",
+      "included_soup": "Marokkanische Gemüsesuppe",
       "description": "Menü 2"
      },
      {
@@ -235,14 +235,14 @@
    "emptyNotes": {
     "2026-12-08": "Feiertag (Mariä Empfängnis) – kein Mittagsmenü angegeben."
    },
-   "menuHint": "Die Karte auf der Webseite hat kein Datum. Diese Seite hat sie am 2.12. zum ersten Mal gesehen. Sobald sie sich ändert, ist klar, dass die neue Wochenkarte online ist.",
-   "menuHintState": "unknown",
+   "menuHint": "Die Karte auf der Webseite hat kein Datum. Sie hat sich am 7.12. geändert und ist damit die Karte dieser Woche.",
+   "menuHintState": "current",
    "import": {
     "state": "ok",
     "message": "",
-    "fingerprint": "eddb1842e9005a38",
-    "first_seen": "2026-12-02",
-    "changed": false
+    "fingerprint": "c1677a1bf207f15e",
+    "first_seen": "2026-12-07",
+    "changed": true
    }
   },
   {
@@ -463,18 +463,128 @@
    ],
    "brandColor": "#2e8b57",
    "days": {
-    "2026-12-07": [],
+    "2026-12-07": [
+     {
+      "name": "Geschnetzeltes Hühnerfilet in Champignons-Paprikasauce dazu Penne",
+      "price": 14.9,
+      "included_soup": "Tagessuppe",
+      "description": "Mittagsmenü"
+     },
+     {
+      "name": "Gnocchi in Gorgonzola Sauce mit Rucola und Grana",
+      "price": 13.9,
+      "description": "Wochenkarte"
+     },
+     {
+      "name": "Geschnetzeltes Hühnerfilet in Pesto Sauce dazu Penne",
+      "price": 16.9,
+      "description": "Wochenkarte"
+     },
+     {
+      "name": "Penne al Forno mit Beinschinken, Artischocken und Mozzarella",
+      "price": 16.9,
+      "description": "Wochenkarte"
+     },
+     {
+      "name": "Hühnerfilet mit Spinat, Tomaten, Zwiebeln und Mozzarella dazu Penne",
+      "price": 18.9,
+      "description": "Weitere Empfehlung der Woche"
+     },
+     {
+      "name": "Tagliatelle al Salmone",
+      "price": 26.9,
+      "description": "Weitere Empfehlung der Woche"
+     }
+    ],
     "2026-12-08": [],
-    "2026-12-09": [],
-    "2026-12-10": [],
-    "2026-12-11": []
+    "2026-12-09": [
+     {
+      "name": "Gnocchi in Gorgonzola Sauce mit Rucola und Grana",
+      "price": 13.9,
+      "description": "Wochenkarte"
+     },
+     {
+      "name": "Geschnetzeltes Hühnerfilet in Pesto Sauce dazu Penne",
+      "price": 16.9,
+      "description": "Wochenkarte"
+     },
+     {
+      "name": "Penne al Forno mit Beinschinken, Artischocken und Mozzarella",
+      "price": 16.9,
+      "description": "Wochenkarte"
+     },
+     {
+      "name": "Hühnerfilet mit Spinat, Tomaten, Zwiebeln und Mozzarella dazu Penne",
+      "price": 18.9,
+      "description": "Weitere Empfehlung der Woche"
+     },
+     {
+      "name": "Tagliatelle al Salmone",
+      "price": 26.9,
+      "description": "Weitere Empfehlung der Woche"
+     }
+    ],
+    "2026-12-10": [
+     {
+      "name": "Gnocchi in Gorgonzola Sauce mit Rucola und Grana",
+      "price": 13.9,
+      "description": "Wochenkarte"
+     },
+     {
+      "name": "Geschnetzeltes Hühnerfilet in Pesto Sauce dazu Penne",
+      "price": 16.9,
+      "description": "Wochenkarte"
+     },
+     {
+      "name": "Penne al Forno mit Beinschinken, Artischocken und Mozzarella",
+      "price": 16.9,
+      "description": "Wochenkarte"
+     },
+     {
+      "name": "Hühnerfilet mit Spinat, Tomaten, Zwiebeln und Mozzarella dazu Penne",
+      "price": 18.9,
+      "description": "Weitere Empfehlung der Woche"
+     },
+     {
+      "name": "Tagliatelle al Salmone",
+      "price": 26.9,
+      "description": "Weitere Empfehlung der Woche"
+     }
+    ],
+    "2026-12-11": [
+     {
+      "name": "Gnocchi in Gorgonzola Sauce mit Rucola und Grana",
+      "price": 13.9,
+      "description": "Wochenkarte"
+     },
+     {
+      "name": "Geschnetzeltes Hühnerfilet in Pesto Sauce dazu Penne",
+      "price": 16.9,
+      "description": "Wochenkarte"
+     },
+     {
+      "name": "Penne al Forno mit Beinschinken, Artischocken und Mozzarella",
+      "price": 16.9,
+      "description": "Wochenkarte"
+     },
+     {
+      "name": "Hühnerfilet mit Spinat, Tomaten, Zwiebeln und Mozzarella dazu Penne",
+      "price": 18.9,
+      "description": "Weitere Empfehlung der Woche"
+     },
+     {
+      "name": "Tagliatelle al Salmone",
+      "price": 26.9,
+      "description": "Weitere Empfehlung der Woche"
+     }
+    ]
    },
    "emptyNotes": {
     "2026-12-08": "Feiertag (Mariä Empfängnis) – kein Mittagsmenü angegeben."
    },
    "import": {
-    "state": "not_published",
-    "message": "Lana zeigt die Woche 2026-11-29 bis 2026-12-04"
+    "state": "ok",
+    "message": ""
    }
   },
   {
@@ -490,18 +600,86 @@
    ],
    "brandColor": "#7a8f3a",
    "days": {
-    "2026-12-07": [],
+    "2026-12-07": [
+     {
+      "name": "Rote Rüben-Laibchen mit weißer Bohnen-Feta Creme und Salat",
+      "price": 12.3,
+      "included_soup": "Karottensuppe mit Tahina",
+      "description": "Tagesspeise"
+     },
+     {
+      "name": "Petersilien-Granatapfel Curry mit Lauch, Kichererbsen, Karotten, Reis und Feta (optional)",
+      "price": 11.3,
+      "description": "Eintopf der Woche · klein 7,50 €"
+     },
+     {
+      "name": "Kürbis-Chinakohl Salat mit Kidneybohnen, Räuchertofu und Senf-Dressing",
+      "price": 11.3,
+      "description": "Salat der Woche · klein 7,50 €"
+     }
+    ],
     "2026-12-08": [],
-    "2026-12-09": [],
-    "2026-12-10": [],
-    "2026-12-11": []
+    "2026-12-09": [
+     {
+      "name": "Kürbis-Lauch Quiche mit Birnen, Bergkäse und Salat",
+      "price": 12.3,
+      "included_soup": "Kartoffel-Fenchel Suppe",
+      "description": "Tagesspeise"
+     },
+     {
+      "name": "Petersilien-Granatapfel Curry mit Lauch, Kichererbsen, Karotten, Reis und Feta (optional)",
+      "price": 11.3,
+      "description": "Eintopf der Woche · klein 7,50 €"
+     },
+     {
+      "name": "Kürbis-Chinakohl Salat mit Kidneybohnen, Räuchertofu und Senf-Dressing",
+      "price": 11.3,
+      "description": "Salat der Woche · klein 7,50 €"
+     }
+    ],
+    "2026-12-10": [
+     {
+      "name": "Karamellisierte Krautfleckerl mit Kürbiskern-Chili Crunch und Salat",
+      "price": 12.3,
+      "included_soup": "Linsen-Zitronen Suppe",
+      "description": "Tagesspeise"
+     },
+     {
+      "name": "Petersilien-Granatapfel Curry mit Lauch, Kichererbsen, Karotten, Reis und Feta (optional)",
+      "price": 11.3,
+      "description": "Eintopf der Woche · klein 7,50 €"
+     },
+     {
+      "name": "Kürbis-Chinakohl Salat mit Kidneybohnen, Räuchertofu und Senf-Dressing",
+      "price": 11.3,
+      "description": "Salat der Woche · klein 7,50 €"
+     }
+    ],
+    "2026-12-11": [
+     {
+      "name": "Fried Rice mit Kürbis, Grünkohl, Tofu-Crumble und Sesam-Gurken Salat",
+      "price": 12.3,
+      "included_soup": "Miso-Zwiebel Suppe",
+      "description": "Tagesspeise"
+     },
+     {
+      "name": "Petersilien-Granatapfel Curry mit Lauch, Kichererbsen, Karotten, Reis und Feta (optional)",
+      "price": 11.3,
+      "description": "Eintopf der Woche · klein 7,50 €"
+     },
+     {
+      "name": "Kürbis-Chinakohl Salat mit Kidneybohnen, Räuchertofu und Senf-Dressing",
+      "price": 11.3,
+      "description": "Salat der Woche · klein 7,50 €"
+     }
+    ]
    },
    "emptyNotes": {
     "2026-12-08": "Feiertag (Mariä Empfängnis) – kein Mittagsmenü angegeben."
    },
    "import": {
-    "state": "not_published",
-    "message": "ditta zeigt die Woche ab 2026-11-30"
+    "state": "ok",
+    "message": ""
    }
   },
   {
@@ -1812,5 +1990,5 @@
    }
   }
  ],
- "updatedAt": "2026-12-06T10:23:59+01:00"
+ "updatedAt": "2026-12-07T10:18:02+01:00"
 }
