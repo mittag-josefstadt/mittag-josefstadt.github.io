@@ -533,6 +533,10 @@ def parse_ditta(text, monday):
         main = dish_text(lines[1:] if soup else lines)
         if len(main) < 4:
             continue
+        if re.search(r"\b(?:feiertag|geschlossen|ruhetag|betriebsurlaub)\b", main, re.I):
+            # 7.12.2026: "DIENSTAG / Feiertag - geschlossen" wurde als Tagesspeise zu 12,30 € gelesen,
+            # dazu Eintopf und Salat der Woche. Ein geschlossener Tag bleibt leer (Hinweis setzt build()).
+            continue
         days[(monday + timedelta(days=index)).isoformat()] = [
             w.dish(main, daily, included_soup=soup, description="Tagesspeise")] + [dict(x) for x in weekly]
     if len(days) < 3:
