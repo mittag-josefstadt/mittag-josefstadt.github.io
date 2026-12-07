@@ -101,6 +101,15 @@ class NearbyReaders(unittest.TestCase):
         with self.assertRaises(wien.NotThisWeek):
             wien.parse_ditta(read("ditta-2026-12-02.txt"), MONDAY + timedelta(days=7))
 
+    def test_ditta_holiday_is_no_dish(self):
+        # 7.12.2026: Die Karte nennt am Dienstag (8.12.) nur "Feiertag - geschlossen".
+        monday = date(2026, 12, 7)
+        days = wien.parse_ditta(read("ditta-2026-12-07.txt"), monday)
+        self.assertEqual(sorted(days), ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-11"])
+        self.assertEqual((days["2026-12-07"][0]["name"], days["2026-12-07"][0]["price"], days["2026-12-07"][0]["included_soup"]),
+                         ("Rote Rüben-Laibchen mit weißer Bohnen-Feta Creme und Salat", 12.3, "Karottensuppe mit Tahina"))
+        self.assertFalse(any("feiertag" in r["name"].casefold() for rows in days.values() for r in rows))
+
     def test_radatz_branch_week_without_saturday(self):
         days = wien.parse_radatz(read("radatz-2026-12-02.txt"), MONDAY)
         self.assertEqual(sorted(days), ["2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04"])
