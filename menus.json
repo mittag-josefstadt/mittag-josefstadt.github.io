@@ -265,16 +265,16 @@
       "price": 4.3
      },
      {
-      "name": "Kalbsreisfleisch mit Jäger-Karotten-Salat",
-      "price": 8.9
+      "name": "Gebackenes Schweinsschnitzel mit Erdäpfelsalat",
+      "price": 8.5
      },
      {
       "name": "Pilzfleischlaberl mit Rahmsauce & Petersilerdäpfel",
       "price": 7.9
      },
      {
-      "name": "Rindsragout \"Wild-Art\" mit Erdäpfelkroketten",
-      "price": 9.6
+      "name": "Heurigenstelze mit Krautsalat",
+      "price": 10.3
      },
      {
       "name": "Panna Cotta mit Himbeermark",
@@ -373,17 +373,101 @@
    "brandColor": "#34495e",
    "days": {
     "2026-12-07": [],
-    "2026-12-08": [],
-    "2026-12-09": [],
-    "2026-12-10": [],
-    "2026-12-11": []
+    "2026-12-08": [
+     {
+      "name": "Feiertag -geöffnet",
+      "price": 10.5,
+      "description": "Mittagsmenü · Vorspeise (Tagessuppe oder Salat) + 2,50 €"
+     },
+     {
+      "name": "Pilz-Ragout mit Servietten-Knödel und Ziegenkäse",
+      "price": 11.9,
+      "description": "Wochenteller I"
+     },
+     {
+      "name": "Saltimboca-Roulade (Huhn) mit Salbei und Schinken, dazu Bratkartoffeln und Jus",
+      "price": 12.9,
+      "description": "Wochenteller II"
+     },
+     {
+      "name": "Boeuf stroganoff mit Baby-Braterdäpfeln",
+      "price": 13.9,
+      "description": "Wochenteller II"
+     }
+    ],
+    "2026-12-09": [
+     {
+      "name": "Pariser Schnitzel mit Erdäpfelsalat",
+      "price": 10.5,
+      "description": "Mittagsmenü · Vorspeise (Tagessuppe oder Salat) + 2,50 €"
+     },
+     {
+      "name": "Pilz-Ragout mit Servietten-Knödel und Ziegenkäse",
+      "price": 11.9,
+      "description": "Wochenteller I"
+     },
+     {
+      "name": "Saltimboca-Roulade (Huhn) mit Salbei und Schinken, dazu Bratkartoffeln und Jus",
+      "price": 12.9,
+      "description": "Wochenteller II"
+     },
+     {
+      "name": "Boeuf stroganoff mit Baby-Braterdäpfeln",
+      "price": 13.9,
+      "description": "Wochenteller II"
+     }
+    ],
+    "2026-12-10": [
+     {
+      "name": "Haloumi-Wrap mit gegrilltem Gemüse, Humus und Braterdäpfeln",
+      "price": 10.5,
+      "description": "Mittagsmenü · Vorspeise (Tagessuppe oder Salat) + 2,50 €"
+     },
+     {
+      "name": "Pilz-Ragout mit Servietten-Knödel und Ziegenkäse",
+      "price": 11.9,
+      "description": "Wochenteller I"
+     },
+     {
+      "name": "Saltimboca-Roulade (Huhn) mit Salbei und Schinken, dazu Bratkartoffeln und Jus",
+      "price": 12.9,
+      "description": "Wochenteller II"
+     },
+     {
+      "name": "Boeuf stroganoff mit Baby-Braterdäpfeln",
+      "price": 13.9,
+      "description": "Wochenteller II"
+     }
+    ],
+    "2026-12-11": [
+     {
+      "name": "Asia-Fisch-Pfanne mit Basmatireis in Sesam-Teriyaki-Sauce",
+      "price": 11.5,
+      "description": "Mittagsmenü · Vorspeise (Tagessuppe oder Salat) + 2,50 €"
+     },
+     {
+      "name": "Pilz-Ragout mit Servietten-Knödel und Ziegenkäse",
+      "price": 11.9,
+      "description": "Wochenteller I"
+     },
+     {
+      "name": "Saltimboca-Roulade (Huhn) mit Salbei und Schinken, dazu Bratkartoffeln und Jus",
+      "price": 12.9,
+      "description": "Wochenteller II"
+     },
+     {
+      "name": "Boeuf stroganoff mit Baby-Braterdäpfeln",
+      "price": 13.9,
+      "description": "Wochenteller II"
+     }
+    ]
    },
    "emptyNotes": {
-    "2026-12-08": "Feiertag (Mariä Empfängnis) – kein Mittagsmenü angegeben."
+    "2026-12-07": "Ruhetag."
    },
    "import": {
-    "state": "not_published",
-    "message": "Marks zeigt 2026-12-01 bis 2026-12-04"
+    "state": "ok",
+    "message": ""
    }
   },
   {
@@ -1990,5 +2074,5 @@
    }
   }
  ],
- "updatedAt": "2026-12-07T10:18:02+01:00"
+ "updatedAt": "2026-12-08T19:21:11+01:00"
 }
