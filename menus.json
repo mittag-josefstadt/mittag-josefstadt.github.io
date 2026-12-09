@@ -284,10 +284,6 @@
     "2026-12-08": [],
     "2026-12-09": [
      {
-      "name": "Steinpilzcremesuppe mit Joseph Brot",
-      "price": 4.3
-     },
-     {
       "name": "Erdäpfelgulasch mit Semmel",
       "price": 7.8
      },
@@ -300,11 +296,11 @@
       "price": 7.8
      },
      {
-      "name": "Hascheenudeln mit Blattsalat",
-      "price": 7.6
+      "name": "Wiener Schnitzel vom Kalb mit Erdäpfelsalat",
+      "price": 9.8
      },
      {
-      "name": "Panna Cotta mit Schokosauce",
+      "name": "Panna Cotta mit Himbeermark",
       "price": 3.0
      }
     ],
@@ -508,7 +504,7 @@
     ],
     "2026-12-10": [
      {
-      "name": "Spiegelei oder Augsburger mit Kohl und Petersilerdäpfeln",
+      "name": "Spiegelei oder Augsburger auf Rahmfisolen mit Petersilerdäpfeln",
       "price": 10.9
      }
     ],
@@ -582,6 +578,12 @@
     ],
     "2026-12-08": [],
     "2026-12-09": [
+     {
+      "name": "Fleischbällchen in pikanter Tomatensauce dazu Curryreis",
+      "price": 14.9,
+      "included_soup": "Tagessuppe",
+      "description": "Mittagsmenü"
+     },
      {
       "name": "Gnocchi in Gorgonzola Sauce mit Rucola und Grana",
       "price": 13.9,
@@ -2074,5 +2076,5 @@
    }
   }
  ],
- "updatedAt": "2026-12-08T19:21:11+01:00"
+ "updatedAt": "2026-12-09T21:54:25+01:00"
 }
