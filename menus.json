@@ -310,19 +310,15 @@
       "price": 4.3
      },
      {
-      "name": "Rindsroulade mit Butterhörnchen",
-      "price": 9.8
-     },
-     {
       "name": "Salonbeuschel vom Kalb mit Serviettenknödel",
       "price": 8.4
      },
      {
-      "name": "Gekochtes Beinfleisch mit Dillfisolen & Erdäpfelrösti",
-      "price": 8.2
+      "name": "Gebratene Gänsekeule mit Rotkraut & Erdäpfelknödel",
+      "price": 18.9
      },
      {
-      "name": "Panna Cotta mit Schokosauce",
+      "name": "Panna Cotta mit Himbeermark",
       "price": 3.0
      }
     ],
@@ -611,6 +607,12 @@
      }
     ],
     "2026-12-10": [
+     {
+      "name": "Piccata Milanese (vom Huhn) dazu Spaghetti Pomodoro",
+      "price": 15.9,
+      "included_soup": "Tagessuppe",
+      "description": "Mittagsmenü"
+     },
      {
       "name": "Gnocchi in Gorgonzola Sauce mit Rucola und Grana",
       "price": 13.9,
@@ -2076,5 +2078,5 @@
    }
   }
  ],
- "updatedAt": "2026-12-09T21:54:25+01:00"
+ "updatedAt": "2026-12-10T23:38:47+01:00"
 }
