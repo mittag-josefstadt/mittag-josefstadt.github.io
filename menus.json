@@ -1,6 +1,6 @@
 {
  "title": "Mittag Lerchenfelder Straße",
- "weekStart": "2026-12-07",
+ "weekStart": "2026-12-14",
  "restaurants": [
   {
    "id": "kantine",
@@ -22,36 +22,39 @@
    ],
    "brandColor": "#1b5e3b",
    "days": {
-    "2026-12-07": [],
-    "2026-12-08": [],
-    "2026-12-09": [
+    "2026-12-14": [
      {
-      "name": "Buntes Ofengemüse dazu Kartoffeln und Rahm-Gurken Salat & grüner Salat",
+      "name": "Kichererbsen Dhal mit Süßkartoffeln und dazu Bulgur",
       "price": null,
-      "description": "Vegan · Hauptspeise · Dazu Obst oder Bio-Fruchtjoghurt",
+      "description": "Vegan · Suppe",
       "priceLabel": " "
      },
      {
-      "name": "Köfte, Hühner Faschiertes, dazu Ofenkartoffeln und Joghurtdip",
+      "name": "Pariser Schnitzel vom Schwein dazu Bratkartoffeln und Walnuss-Karotten-Salat",
       "price": null,
-      "description": "Traditionell · Hauptspeise · Dazu Obst oder Bio-Fruchtjoghurt",
+      "description": "Traditionell · Suppe",
       "priceLabel": " "
      }
     ],
-    "2026-12-10": [
+    "2026-12-15": [],
+    "2026-12-16": [],
+    "2026-12-17": [
      {
-      "name": "Rote Rüben Salat mit Apfel, Fetakäse und Walnüssen",
+      "name": "Linsensalat mit Gemüse und extra geriebenen Fetakäse",
       "price": null,
       "description": "Vegan · Salat · Dazu Gebäckkorb (Bio)",
       "priceLabel": " "
      }
     ],
-    "2026-12-11": []
+    "2026-12-18": []
    },
    "emptyNotes": {
-    "2026-12-07": "Kein Angebot.",
-    "2026-12-08": "Kein Angebot.",
-    "2026-12-11": "Kein Angebot."
+    "2026-12-15": "Kein Angebot.",
+    "2026-12-16": "Gerichte noch nicht angegeben.",
+    "2026-12-18": "Kein Angebot."
+   },
+   "dayNotes": {
+    "2026-12-14": "Hauptspeisen-Buffet am Montag - Keine Suppe"
    },
    "import": {
     "state": "ok",
@@ -74,7 +77,7 @@
    ],
    "brandColor": "#2f6f8f",
    "days": {
-    "2026-12-07": [
+    "2026-12-14": [
      {
       "name": "Spinat-Emmentaler-Gnocchi garniert mit Rucola sowie Granat- und Pinienkernen",
       "price": 14.5,
@@ -113,8 +116,46 @@
       "description": "Mittags-Bowl · Marinierter Lachs (roh), Jasminreis, Erbsenpüree, Avocado, Edemame, Jungzwiebel, Cobansalat, Rotkrautsalat, garniert mit Wasabi-Majo"
      }
     ],
-    "2026-12-08": [],
-    "2026-12-09": [
+    "2026-12-15": [
+     {
+      "name": "Rote Rüben Couscouspfanne mit Kräutern, gegrilltem Fetakäse, Babyspinat und Pinienkernen",
+      "price": 14.5,
+      "included_soup": "Pastinakencremesuppe",
+      "description": "Menü 1"
+     },
+     {
+      "name": "Köftespieße mit Kartoffeln und Cherrytomaten dazu Reis und Coleslaw",
+      "price": 15.5,
+      "included_soup": "Pastinakencremesuppe",
+      "description": "Menü 2"
+     },
+     {
+      "name": "Hühnergyros Bowl",
+      "price": 15.5,
+      "description": "Mittags-Bowl · Gegrilltes Hühnerfleisch, Jasminreis, Süßkartoffel, Tzatziki, Cobansalat, Rotkrautsalat, garniert mit Joghurt-Kräuter-Sauce"
+     },
+     {
+      "name": "Damaskusköfte Bowl",
+      "price": 15.5,
+      "description": "Mittags-Bowl · Gegrillte Bio Rind-Lamm-Laibchen, Jasminreis, Süßkartoffel, Tzatziki, Cobansalat, Rotkrautsalat, garniert mit Mango-Curry-Sauce"
+     },
+     {
+      "name": "Halloumi Bowl",
+      "price": 14.9,
+      "description": "Mittags-Bowl · Knusprig gebackene Hallouimikäsestreifen, Jasminreis, Tzatziki, Babaganoush, Edemame, Cobansalat, Rotkrautsalat, garniert mit Mango-Curry-Sauce"
+     },
+     {
+      "name": "Orientalische Bowl",
+      "price": 13.9,
+      "description": "Mittags-Bowl · Falafel, Jasminreis, Süßkartoffel, Edemame, Hummus, Cobansalat, Rotkrautsalat, garniert mit Tahini Dip und Granatapfelkernen"
+     },
+     {
+      "name": "Lachs Bowl",
+      "price": 15.9,
+      "description": "Mittags-Bowl · Marinierter Lachs (roh), Jasminreis, Erbsenpüree, Avocado, Edemame, Jungzwiebel, Cobansalat, Rotkrautsalat, garniert mit Wasabi-Majo"
+     }
+    ],
+    "2026-12-16": [
      {
       "name": "Grüne Linsen-Melanzani-Auflauf überbacken mit veganem Käse dazu Reis und Avocado-Kidneybohnen-Dip",
       "price": 14.5,
@@ -153,7 +194,7 @@
       "description": "Mittags-Bowl · Marinierter Lachs (roh), Jasminreis, Erbsenpüree, Avocado, Edemame, Jungzwiebel, Cobansalat, Rotkrautsalat, garniert mit Wasabi-Majo"
      }
     ],
-    "2026-12-10": [
+    "2026-12-17": [
      {
       "name": "\"Sebzeli Sulu Fasulye\": Türkischer Fisolen-Gemüse-Eintopf dazu Reis und Joghurt",
       "price": 14.5,
@@ -192,7 +233,7 @@
       "description": "Mittags-Bowl · Marinierter Lachs (roh), Jasminreis, Erbsenpüree, Avocado, Edemame, Jungzwiebel, Cobansalat, Rotkrautsalat, garniert mit Wasabi-Majo"
      }
     ],
-    "2026-12-11": [
+    "2026-12-18": [
      {
       "name": "Kaspressknödel dazu Gurken-Joghurt-Dip und Blattsalat",
       "price": 14.5,
@@ -232,9 +273,6 @@
      }
     ]
    },
-   "emptyNotes": {
-    "2026-12-08": "Feiertag (Mariä Empfängnis) – kein Mittagsmenü angegeben."
-   },
    "menuHint": "Die Karte auf der Webseite hat kein Datum. Sie hat sich am 7.12. geändert und ist damit die Karte dieser Woche.",
    "menuHintState": "current",
    "import": {
@@ -259,94 +297,15 @@
    ],
    "brandColor": "#c8102e",
    "days": {
-    "2026-12-07": [
-     {
-      "name": "Gemüsecremesuppe mit Joseph Brot",
-      "price": 4.3
-     },
-     {
-      "name": "Gebackenes Schweinsschnitzel mit Erdäpfelsalat",
-      "price": 8.5
-     },
-     {
-      "name": "Pilzfleischlaberl mit Rahmsauce & Petersilerdäpfel",
-      "price": 7.9
-     },
-     {
-      "name": "Heurigenstelze mit Krautsalat",
-      "price": 10.3
-     },
-     {
-      "name": "Panna Cotta mit Himbeermark",
-      "price": 3.0
-     }
-    ],
-    "2026-12-08": [],
-    "2026-12-09": [
-     {
-      "name": "Erdäpfelgulasch mit Semmel",
-      "price": 7.8
-     },
-     {
-      "name": "Hirschragout mit Erdäpfelknödel",
-      "price": 9.9
-     },
-     {
-      "name": "Halbes Brathendl mit Erdäpfelsalat",
-      "price": 7.8
-     },
-     {
-      "name": "Wiener Schnitzel vom Kalb mit Erdäpfelsalat",
-      "price": 9.8
-     },
-     {
-      "name": "Panna Cotta mit Himbeermark",
-      "price": 3.0
-     }
-    ],
-    "2026-12-10": [
-     {
-      "name": "Karotten-Ingwer-Suppe mit Joseph Brot",
-      "price": 4.3
-     },
-     {
-      "name": "Salonbeuschel vom Kalb mit Serviettenknödel",
-      "price": 8.4
-     },
-     {
-      "name": "Gebratene Gänsekeule mit Rotkraut & Erdäpfelknödel",
-      "price": 18.9
-     },
-     {
-      "name": "Panna Cotta mit Himbeermark",
-      "price": 3.0
-     }
-    ],
-    "2026-12-11": [
-     {
-      "name": "Ganslsuppe",
-      "price": 4.5
-     },
-     {
-      "name": "Cordon Bleu vom Schwein gefüllt mit Speck-Zwiebel & Petersilerdäpfel",
-      "price": 8.4
-     },
-     {
-      "name": "Gebackenes Schollenfilet mit Sauce Tartare & Petersilerdäpfel",
-      "price": 9.9
-     },
-     {
-      "name": "Marillenknödel 3 Stück",
-      "price": 7.5
-     }
-    ]
-   },
-   "emptyNotes": {
-    "2026-12-08": "Feiertag (Mariä Empfängnis) – kein Mittagsmenü angegeben."
+    "2026-12-14": [],
+    "2026-12-15": [],
+    "2026-12-16": [],
+    "2026-12-17": [],
+    "2026-12-18": []
    },
    "import": {
-    "state": "ok",
-    "message": ""
+    "state": "not_published",
+    "message": "Radatz zeigt die Woche ab 2026-12-07"
    }
   },
   {
@@ -364,102 +323,15 @@
    ],
    "brandColor": "#34495e",
    "days": {
-    "2026-12-07": [],
-    "2026-12-08": [
-     {
-      "name": "Feiertag -geöffnet",
-      "price": 10.5,
-      "description": "Mittagsmenü · Vorspeise (Tagessuppe oder Salat) + 2,50 €"
-     },
-     {
-      "name": "Pilz-Ragout mit Servietten-Knödel und Ziegenkäse",
-      "price": 11.9,
-      "description": "Wochenteller I"
-     },
-     {
-      "name": "Saltimboca-Roulade (Huhn) mit Salbei und Schinken, dazu Bratkartoffeln und Jus",
-      "price": 12.9,
-      "description": "Wochenteller II"
-     },
-     {
-      "name": "Boeuf stroganoff mit Baby-Braterdäpfeln",
-      "price": 13.9,
-      "description": "Wochenteller II"
-     }
-    ],
-    "2026-12-09": [
-     {
-      "name": "Pariser Schnitzel mit Erdäpfelsalat",
-      "price": 10.5,
-      "description": "Mittagsmenü · Vorspeise (Tagessuppe oder Salat) + 2,50 €"
-     },
-     {
-      "name": "Pilz-Ragout mit Servietten-Knödel und Ziegenkäse",
-      "price": 11.9,
-      "description": "Wochenteller I"
-     },
-     {
-      "name": "Saltimboca-Roulade (Huhn) mit Salbei und Schinken, dazu Bratkartoffeln und Jus",
-      "price": 12.9,
-      "description": "Wochenteller II"
-     },
-     {
-      "name": "Boeuf stroganoff mit Baby-Braterdäpfeln",
-      "price": 13.9,
-      "description": "Wochenteller II"
-     }
-    ],
-    "2026-12-10": [
-     {
-      "name": "Haloumi-Wrap mit gegrilltem Gemüse, Humus und Braterdäpfeln",
-      "price": 10.5,
-      "description": "Mittagsmenü · Vorspeise (Tagessuppe oder Salat) + 2,50 €"
-     },
-     {
-      "name": "Pilz-Ragout mit Servietten-Knödel und Ziegenkäse",
-      "price": 11.9,
-      "description": "Wochenteller I"
-     },
-     {
-      "name": "Saltimboca-Roulade (Huhn) mit Salbei und Schinken, dazu Bratkartoffeln und Jus",
-      "price": 12.9,
-      "description": "Wochenteller II"
-     },
-     {
-      "name": "Boeuf stroganoff mit Baby-Braterdäpfeln",
-      "price": 13.9,
-      "description": "Wochenteller II"
-     }
-    ],
-    "2026-12-11": [
-     {
-      "name": "Asia-Fisch-Pfanne mit Basmatireis in Sesam-Teriyaki-Sauce",
-      "price": 11.5,
-      "description": "Mittagsmenü · Vorspeise (Tagessuppe oder Salat) + 2,50 €"
-     },
-     {
-      "name": "Pilz-Ragout mit Servietten-Knödel und Ziegenkäse",
-      "price": 11.9,
-      "description": "Wochenteller I"
-     },
-     {
-      "name": "Saltimboca-Roulade (Huhn) mit Salbei und Schinken, dazu Bratkartoffeln und Jus",
-      "price": 12.9,
-      "description": "Wochenteller II"
-     },
-     {
-      "name": "Boeuf stroganoff mit Baby-Braterdäpfeln",
-      "price": 13.9,
-      "description": "Wochenteller II"
-     }
-    ]
-   },
-   "emptyNotes": {
-    "2026-12-07": "Ruhetag."
+    "2026-12-14": [],
+    "2026-12-15": [],
+    "2026-12-16": [],
+    "2026-12-17": [],
+    "2026-12-18": []
    },
    "import": {
-    "state": "ok",
-    "message": ""
+    "state": "not_published",
+    "message": "Marks zeigt 2026-12-07 bis 2026-12-11"
    }
   },
   {
@@ -477,46 +349,56 @@
    ],
    "brandColor": "#8c5a3c",
    "days": {
-    "2026-12-07": [
+    "2026-12-14": [
      {
-      "name": "Gebackener Camembert mit Preiselbeeren und Salat",
+      "name": "Gemüse Laibchen mit Joghurt Soße und Salat",
       "price": 10.9
      },
      {
-      "name": "Schinkenfleckerl mit Joghurtsoße",
+      "name": "Kapernschnitzel mit Reis",
       "price": 10.9
      }
     ],
-    "2026-12-08": [],
-    "2026-12-09": [
+    "2026-12-15": [
      {
-      "name": "Tortellini mit Käsesoße",
+      "name": "Brokkolistrudel mit Kräutersauce",
       "price": 10.9
      },
      {
-      "name": "Faschierter Braten mit Erdäpfelpüree",
+      "name": "Paprikahenderl mit Nudeln",
       "price": 11.9
      }
     ],
-    "2026-12-10": [
+    "2026-12-16": [
      {
-      "name": "Spiegelei oder Augsburger auf Rahmfisolen mit Petersilerdäpfeln",
+      "name": "Tortellini mit Tomatensauce",
       "price": 10.9
+     },
+     {
+      "name": "Wiener Schnitzel vom Schwein mit Erdäpfel-Vogerlsalat",
+      "price": 11.9
      }
     ],
-    "2026-12-11": [
+    "2026-12-17": [
      {
-      "name": "Scheiterhaufen mit hausgemachter Fruchtsoße",
+      "name": "Spiegelei auf hausgemachtem Cremespinat mit Rösti",
+      "price": 10.9
+     },
+     {
+      "name": "Hüferschwanzerl auf hausgemachtem Cremespinat mit Rösti",
+      "price": 11.9
+     }
+    ],
+    "2026-12-18": [
+     {
+      "name": "Gebackene Apfelspalten mit Vanillesoße",
       "price": 9.5
      },
      {
-      "name": "Zanderfilet natur mit Kürbisrisotto",
+      "name": "Zanderfilet natur mit Petersilerdäpfeln",
       "price": 11.9
      }
     ]
-   },
-   "emptyNotes": {
-    "2026-12-08": "Feiertag (Mariä Empfängnis) – kein Mittagsmenü angegeben."
    },
    "import": {
     "state": "ok",
@@ -539,140 +421,15 @@
    ],
    "brandColor": "#2e8b57",
    "days": {
-    "2026-12-07": [
-     {
-      "name": "Geschnetzeltes Hühnerfilet in Champignons-Paprikasauce dazu Penne",
-      "price": 14.9,
-      "included_soup": "Tagessuppe",
-      "description": "Mittagsmenü"
-     },
-     {
-      "name": "Gnocchi in Gorgonzola Sauce mit Rucola und Grana",
-      "price": 13.9,
-      "description": "Wochenkarte"
-     },
-     {
-      "name": "Geschnetzeltes Hühnerfilet in Pesto Sauce dazu Penne",
-      "price": 16.9,
-      "description": "Wochenkarte"
-     },
-     {
-      "name": "Penne al Forno mit Beinschinken, Artischocken und Mozzarella",
-      "price": 16.9,
-      "description": "Wochenkarte"
-     },
-     {
-      "name": "Hühnerfilet mit Spinat, Tomaten, Zwiebeln und Mozzarella dazu Penne",
-      "price": 18.9,
-      "description": "Weitere Empfehlung der Woche"
-     },
-     {
-      "name": "Tagliatelle al Salmone",
-      "price": 26.9,
-      "description": "Weitere Empfehlung der Woche"
-     }
-    ],
-    "2026-12-08": [],
-    "2026-12-09": [
-     {
-      "name": "Fleischbällchen in pikanter Tomatensauce dazu Curryreis",
-      "price": 14.9,
-      "included_soup": "Tagessuppe",
-      "description": "Mittagsmenü"
-     },
-     {
-      "name": "Gnocchi in Gorgonzola Sauce mit Rucola und Grana",
-      "price": 13.9,
-      "description": "Wochenkarte"
-     },
-     {
-      "name": "Geschnetzeltes Hühnerfilet in Pesto Sauce dazu Penne",
-      "price": 16.9,
-      "description": "Wochenkarte"
-     },
-     {
-      "name": "Penne al Forno mit Beinschinken, Artischocken und Mozzarella",
-      "price": 16.9,
-      "description": "Wochenkarte"
-     },
-     {
-      "name": "Hühnerfilet mit Spinat, Tomaten, Zwiebeln und Mozzarella dazu Penne",
-      "price": 18.9,
-      "description": "Weitere Empfehlung der Woche"
-     },
-     {
-      "name": "Tagliatelle al Salmone",
-      "price": 26.9,
-      "description": "Weitere Empfehlung der Woche"
-     }
-    ],
-    "2026-12-10": [
-     {
-      "name": "Piccata Milanese (vom Huhn) dazu Spaghetti Pomodoro",
-      "price": 15.9,
-      "included_soup": "Tagessuppe",
-      "description": "Mittagsmenü"
-     },
-     {
-      "name": "Gnocchi in Gorgonzola Sauce mit Rucola und Grana",
-      "price": 13.9,
-      "description": "Wochenkarte"
-     },
-     {
-      "name": "Geschnetzeltes Hühnerfilet in Pesto Sauce dazu Penne",
-      "price": 16.9,
-      "description": "Wochenkarte"
-     },
-     {
-      "name": "Penne al Forno mit Beinschinken, Artischocken und Mozzarella",
-      "price": 16.9,
-      "description": "Wochenkarte"
-     },
-     {
-      "name": "Hühnerfilet mit Spinat, Tomaten, Zwiebeln und Mozzarella dazu Penne",
-      "price": 18.9,
-      "description": "Weitere Empfehlung der Woche"
-     },
-     {
-      "name": "Tagliatelle al Salmone",
-      "price": 26.9,
-      "description": "Weitere Empfehlung der Woche"
-     }
-    ],
-    "2026-12-11": [
-     {
-      "name": "Gnocchi in Gorgonzola Sauce mit Rucola und Grana",
-      "price": 13.9,
-      "description": "Wochenkarte"
-     },
-     {
-      "name": "Geschnetzeltes Hühnerfilet in Pesto Sauce dazu Penne",
-      "price": 16.9,
-      "description": "Wochenkarte"
-     },
-     {
-      "name": "Penne al Forno mit Beinschinken, Artischocken und Mozzarella",
-      "price": 16.9,
-      "description": "Wochenkarte"
-     },
-     {
-      "name": "Hühnerfilet mit Spinat, Tomaten, Zwiebeln und Mozzarella dazu Penne",
-      "price": 18.9,
-      "description": "Weitere Empfehlung der Woche"
-     },
-     {
-      "name": "Tagliatelle al Salmone",
-      "price": 26.9,
-      "description": "Weitere Empfehlung der Woche"
-     }
-    ]
-   },
-   "emptyNotes": {
-    "2026-12-08": "Feiertag (Mariä Empfängnis) – kein Mittagsmenü angegeben."
+    "2026-12-14": [],
+    "2026-12-15": [],
+    "2026-12-16": [],
+    "2026-12-17": [],
+    "2026-12-18": []
    },
    "import": {
-    "state": "ok",
-    "message": ""
+    "state": "not_published",
+    "message": "Lana zeigt die Woche 2026-12-07 bis 2026-12-11"
    }
   },
   {
@@ -688,86 +445,15 @@
    ],
    "brandColor": "#7a8f3a",
    "days": {
-    "2026-12-07": [
-     {
-      "name": "Rote Rüben-Laibchen mit weißer Bohnen-Feta Creme und Salat",
-      "price": 12.3,
-      "included_soup": "Karottensuppe mit Tahina",
-      "description": "Tagesspeise"
-     },
-     {
-      "name": "Petersilien-Granatapfel Curry mit Lauch, Kichererbsen, Karotten, Reis und Feta (optional)",
-      "price": 11.3,
-      "description": "Eintopf der Woche · klein 7,50 €"
-     },
-     {
-      "name": "Kürbis-Chinakohl Salat mit Kidneybohnen, Räuchertofu und Senf-Dressing",
-      "price": 11.3,
-      "description": "Salat der Woche · klein 7,50 €"
-     }
-    ],
-    "2026-12-08": [],
-    "2026-12-09": [
-     {
-      "name": "Kürbis-Lauch Quiche mit Birnen, Bergkäse und Salat",
-      "price": 12.3,
-      "included_soup": "Kartoffel-Fenchel Suppe",
-      "description": "Tagesspeise"
-     },
-     {
-      "name": "Petersilien-Granatapfel Curry mit Lauch, Kichererbsen, Karotten, Reis und Feta (optional)",
-      "price": 11.3,
-      "description": "Eintopf der Woche · klein 7,50 €"
-     },
-     {
-      "name": "Kürbis-Chinakohl Salat mit Kidneybohnen, Räuchertofu und Senf-Dressing",
-      "price": 11.3,
-      "description": "Salat der Woche · klein 7,50 €"
-     }
-    ],
-    "2026-12-10": [
-     {
-      "name": "Karamellisierte Krautfleckerl mit Kürbiskern-Chili Crunch und Salat",
-      "price": 12.3,
-      "included_soup": "Linsen-Zitronen Suppe",
-      "description": "Tagesspeise"
-     },
-     {
-      "name": "Petersilien-Granatapfel Curry mit Lauch, Kichererbsen, Karotten, Reis und Feta (optional)",
-      "price": 11.3,
-      "description": "Eintopf der Woche · klein 7,50 €"
-     },
-     {
-      "name": "Kürbis-Chinakohl Salat mit Kidneybohnen, Räuchertofu und Senf-Dressing",
-      "price": 11.3,
-      "description": "Salat der Woche · klein 7,50 €"
-     }
-    ],
-    "2026-12-11": [
-     {
-      "name": "Fried Rice mit Kürbis, Grünkohl, Tofu-Crumble und Sesam-Gurken Salat",
-      "price": 12.3,
-      "included_soup": "Miso-Zwiebel Suppe",
-      "description": "Tagesspeise"
-     },
-     {
-      "name": "Petersilien-Granatapfel Curry mit Lauch, Kichererbsen, Karotten, Reis und Feta (optional)",
-      "price": 11.3,
-      "description": "Eintopf der Woche · klein 7,50 €"
-     },
-     {
-      "name": "Kürbis-Chinakohl Salat mit Kidneybohnen, Räuchertofu und Senf-Dressing",
-      "price": 11.3,
-      "description": "Salat der Woche · klein 7,50 €"
-     }
-    ]
-   },
-   "emptyNotes": {
-    "2026-12-08": "Feiertag (Mariä Empfängnis) – kein Mittagsmenü angegeben."
+    "2026-12-14": [],
+    "2026-12-15": [],
+    "2026-12-16": [],
+    "2026-12-17": [],
+    "2026-12-18": []
    },
    "import": {
-    "state": "ok",
-    "message": ""
+    "state": "not_published",
+    "message": "ditta zeigt die Woche ab 2026-12-07"
    }
   },
   {
@@ -783,7 +469,7 @@
    ],
    "brandColor": "#e0442e",
    "days": {
-    "2026-12-07": [
+    "2026-12-14": [
      {
       "name": "Döner Hendl im Hausbrot, Dürüm oder Tombik-Sandwich (120 g, 170 g: 12,80 €)",
       "price": 8.9,
@@ -807,8 +493,7 @@
       "price": 15.9
      }
     ],
-    "2026-12-08": [],
-    "2026-12-09": [
+    "2026-12-15": [
      {
       "name": "Döner Hendl im Hausbrot, Dürüm oder Tombik-Sandwich (120 g, 170 g: 12,80 €)",
       "price": 8.9,
@@ -832,7 +517,7 @@
       "price": 15.9
      }
     ],
-    "2026-12-10": [
+    "2026-12-16": [
      {
       "name": "Döner Hendl im Hausbrot, Dürüm oder Tombik-Sandwich (120 g, 170 g: 12,80 €)",
       "price": 8.9,
@@ -856,7 +541,31 @@
       "price": 15.9
      }
     ],
-    "2026-12-11": [
+    "2026-12-17": [
+     {
+      "name": "Döner Hendl im Hausbrot, Dürüm oder Tombik-Sandwich (120 g, 170 g: 12,80 €)",
+      "price": 8.9,
+      "description": "2 Saucen nach Wahl inklusive"
+     },
+     {
+      "name": "Döner Rind im Hausbrot, Dürüm oder Tombik-Sandwich (120 g, 170 g: 13,80 €)",
+      "price": 9.9,
+      "description": "2 Saucen nach Wahl inklusive"
+     },
+     {
+      "name": "Hippie Hummus Falafel im Hausbrot, Dürüm oder Sandwich",
+      "price": 7.9
+     },
+     {
+      "name": "Döner-Teller Hendl mit Salat und Pommes oder Reis (150 g, 200 g: 17,90 €)",
+      "price": 14.9
+     },
+     {
+      "name": "Döner-Teller Rind mit Salat und Pommes oder Reis (150 g, 200 g: 18,90 €)",
+      "price": 15.9
+     }
+    ],
+    "2026-12-18": [
      {
       "name": "Döner Hendl im Hausbrot, Dürüm oder Tombik-Sandwich (120 g, 170 g: 12,80 €)",
       "price": 8.9,
@@ -880,9 +589,6 @@
       "price": 15.9
      }
     ]
-   },
-   "emptyNotes": {
-    "2026-12-08": "Feiertag (Mariä Empfängnis) – kein Mittagsmenü angegeben."
    },
    "import": {
     "state": "ok",
@@ -907,7 +613,7 @@
    ],
    "brandColor": "#4f7a3a",
    "days": {
-    "2026-12-07": [
+    "2026-12-14": [
      {
       "name": "Lachs Bento",
       "price": 16.9,
@@ -931,8 +637,31 @@
       "price": 15.5
      }
     ],
-    "2026-12-08": [],
-    "2026-12-09": [
+    "2026-12-15": [
+     {
+      "name": "Lachs Bento",
+      "price": 16.9,
+      "description": "Misosuppe, Reis und 3 Beilagen inklusive"
+     },
+     {
+      "name": "Sushi Bento",
+      "price": 15.9,
+      "description": "Misosuppe, Reis und 3 Beilagen inklusive"
+     },
+     {
+      "name": "Miso Ramen",
+      "price": 15.5
+     },
+     {
+      "name": "Shoyu Ramen",
+      "price": 15.5
+     },
+     {
+      "name": "Chili Ramen",
+      "price": 15.5
+     }
+    ],
+    "2026-12-16": [
      {
       "name": "Hühnerspieß Bento",
       "price": 15.9,
@@ -956,7 +685,7 @@
       "price": 15.5
      }
     ],
-    "2026-12-10": [
+    "2026-12-17": [
      {
       "name": "Hühnerspieß Bento",
       "price": 15.9,
@@ -980,7 +709,7 @@
       "price": 15.5
      }
     ],
-    "2026-12-11": [
+    "2026-12-18": [
      {
       "name": "Rindfleisch Bento",
       "price": 15.9,
@@ -1005,9 +734,6 @@
      }
     ]
    },
-   "emptyNotes": {
-    "2026-12-08": "Feiertag (Mariä Empfängnis) – kein Mittagsmenü angegeben."
-   },
    "import": {
     "state": "ok",
     "message": "",
@@ -1029,9 +755,8 @@
    ],
    "brandColor": "#b5463a",
    "days": {
-    "2026-12-07": [],
-    "2026-12-08": [],
-    "2026-12-09": [
+    "2026-12-14": [],
+    "2026-12-15": [
      {
       "name": "Ramen Chicken",
       "price": 13.9,
@@ -1148,7 +873,7 @@
       "description": "Salat und Obst inklusive (Obst nur vor Ort)"
      }
     ],
-    "2026-12-10": [
+    "2026-12-16": [
      {
       "name": "Ramen Chicken",
       "price": 13.9,
@@ -1265,7 +990,124 @@
       "description": "Salat und Obst inklusive (Obst nur vor Ort)"
      }
     ],
-    "2026-12-11": [
+    "2026-12-17": [
+     {
+      "name": "Ramen Chicken",
+      "price": 13.9,
+      "description": "Salat und Obst inklusive (Obst nur vor Ort)"
+     },
+     {
+      "name": "Ramen Beef",
+      "price": 15.9,
+      "description": "Salat und Obst inklusive (Obst nur vor Ort)"
+     },
+     {
+      "name": "Ramen Chasiu",
+      "price": 14.9,
+      "description": "Salat und Obst inklusive (Obst nur vor Ort)"
+     },
+     {
+      "name": "Ramen Veggie Miso",
+      "price": 12.9,
+      "description": "Salat und Obst inklusive (Obst nur vor Ort)"
+     },
+     {
+      "name": "Sake Sushi Set",
+      "price": 12.9,
+      "description": "Salat und Obst inklusive (Obst nur vor Ort)"
+     },
+     {
+      "name": "Mix Sushi Set",
+      "price": 13.9,
+      "description": "Salat und Obst inklusive (Obst nur vor Ort)"
+     },
+     {
+      "name": "Avocado Light Roll",
+      "price": 12.9,
+      "description": "Salat und Obst inklusive (Obst nur vor Ort)"
+     },
+     {
+      "name": "Sake Dream Light Roll",
+      "price": 13.9,
+      "description": "Salat und Obst inklusive (Obst nur vor Ort)"
+     },
+     {
+      "name": "Poke Sashimi Bowl",
+      "price": 14.9,
+      "description": "Salat und Obst inklusive (Obst nur vor Ort)"
+     },
+     {
+      "name": "Salmon Poke Bowl",
+      "price": 13.9,
+      "description": "Salat und Obst inklusive (Obst nur vor Ort)"
+     },
+     {
+      "name": "Veggie Mix Poke Bowl",
+      "price": 13.9,
+      "description": "Salat und Obst inklusive (Obst nur vor Ort)"
+     },
+     {
+      "name": "Crispy Korean Chili Chicken | Cauliflower",
+      "price": 10.9,
+      "description": "Salat und Obst inklusive (Obst nur vor Ort)"
+     },
+     {
+      "name": "Beef Bulgogi mit Spiegelei",
+      "price": 11.9,
+      "description": "Salat und Obst inklusive (Obst nur vor Ort)"
+     },
+     {
+      "name": "Thai Basil Chicken (auch Beef 11,90 / Garnelen 11,90 €)",
+      "price": 10.9,
+      "description": "Salat und Obst inklusive (Obst nur vor Ort)"
+     },
+     {
+      "name": "Flame Grilled Teriyaki Salmon",
+      "price": 13.9,
+      "description": "Salat und Obst inklusive (Obst nur vor Ort)"
+     },
+     {
+      "name": "Red Thai Curry Chicken | Tofu",
+      "price": 10.9,
+      "description": "Salat und Obst inklusive (Obst nur vor Ort)"
+     },
+     {
+      "name": "Crispy Curry Duck",
+      "price": 12.9,
+      "description": "Salat und Obst inklusive (Obst nur vor Ort)"
+     },
+     {
+      "name": "Spicy Crispy Duck Szechuan Style",
+      "price": 12.9,
+      "description": "Salat und Obst inklusive (Obst nur vor Ort)"
+     },
+     {
+      "name": "Crunchy Mushroom Mix",
+      "price": 10.9,
+      "description": "Salat und Obst inklusive (Obst nur vor Ort)"
+     },
+     {
+      "name": "Tofu-Wok-Gemüse",
+      "price": 10.9,
+      "description": "Salat und Obst inklusive (Obst nur vor Ort)"
+     },
+     {
+      "name": "Torikatsu mit Coleslaw",
+      "price": 11.9,
+      "description": "Salat und Obst inklusive (Obst nur vor Ort)"
+     },
+     {
+      "name": "Flame Grilled Chicken",
+      "price": 10.9,
+      "description": "Salat und Obst inklusive (Obst nur vor Ort)"
+     },
+     {
+      "name": "Pad Thai Noodles Chicken (auch Garnelen 12,90 / Tofu 10,90 €)",
+      "price": 10.9,
+      "description": "Salat und Obst inklusive (Obst nur vor Ort)"
+     }
+    ],
+    "2026-12-18": [
      {
       "name": "Ramen Chicken",
       "price": 13.9,
@@ -1384,8 +1226,7 @@
     ]
    },
    "emptyNotes": {
-    "2026-12-07": "Montag kein Business Lunch.",
-    "2026-12-08": "Feiertag (Mariä Empfängnis) – kein Mittagsmenü angegeben."
+    "2026-12-14": "Montag kein Business Lunch."
    },
    "import": {
     "state": "ok",
@@ -1410,9 +1251,8 @@
    ],
    "brandColor": "#c0392b",
    "days": {
-    "2026-12-07": [],
-    "2026-12-08": [],
-    "2026-12-09": [
+    "2026-12-14": [],
+    "2026-12-15": [
      {
       "name": "Tofu-steak mit Wokgemüse",
       "price": 11.6,
@@ -1439,7 +1279,7 @@
       "description": "Mittagskarte · Tagessuppe oder Grünsalat inklusive"
      }
     ],
-    "2026-12-10": [
+    "2026-12-16": [
      {
       "name": "Tofu-steak mit Wokgemüse",
       "price": 11.6,
@@ -1466,7 +1306,34 @@
       "description": "Mittagskarte · Tagessuppe oder Grünsalat inklusive"
      }
     ],
-    "2026-12-11": [
+    "2026-12-17": [
+     {
+      "name": "Tofu-steak mit Wokgemüse",
+      "price": 11.6,
+      "description": "Mittagskarte · Tagessuppe oder Grünsalat inklusive"
+     },
+     {
+      "name": "Maishähnchen mit Gemüse in Rot-curry Sauce (leicht scharf)",
+      "price": 12.8,
+      "description": "Mittagskarte · Tagessuppe oder Grünsalat inklusive"
+     },
+     {
+      "name": "Ente auf Hausnudeln mit Gemüse (leicht scharf)",
+      "price": 12.9,
+      "description": "Mittagskarte · Tagessuppe oder Grünsalat inklusive"
+     },
+     {
+      "name": "Calamari mit Gemüse und Kimchi (leciht scharf)",
+      "price": 13.4,
+      "description": "Mittagskarte · Tagessuppe oder Grünsalat inklusive"
+     },
+     {
+      "name": "Wadschinken mit Süßkartoffel-nudeln (leicht scharf)",
+      "price": 13.2,
+      "description": "Mittagskarte · Tagessuppe oder Grünsalat inklusive"
+     }
+    ],
+    "2026-12-18": [
      {
       "name": "Tofu-steak mit Wokgemüse",
       "price": 11.6,
@@ -1495,8 +1362,7 @@
     ]
    },
    "emptyNotes": {
-    "2026-12-07": "Montag geschlossen. Mittagskarte Dienstag bis Freitag.",
-    "2026-12-08": "Feiertag (Mariä Empfängnis) – kein Mittagsmenü angegeben."
+    "2026-12-14": "Montag geschlossen. Mittagskarte Dienstag bis Freitag."
    },
    "import": {
     "state": "ok",
@@ -1520,18 +1386,18 @@
    ],
    "brandColor": "#d4a017",
    "days": {
-    "2026-12-07": [],
-    "2026-12-08": [],
-    "2026-12-09": [],
-    "2026-12-10": [],
-    "2026-12-11": []
+    "2026-12-14": [],
+    "2026-12-15": [],
+    "2026-12-16": [],
+    "2026-12-17": [],
+    "2026-12-18": []
    },
    "emptyNotes": {
-    "2026-12-07": "Nicht abrufbar – die Webseite des Lokals erlaubt keinen automatischen Abruf.",
-    "2026-12-08": "Feiertag (Mariä Empfängnis) – kein Mittagsmenü angegeben.",
-    "2026-12-09": "Nicht abrufbar – die Webseite des Lokals erlaubt keinen automatischen Abruf.",
-    "2026-12-10": "Nicht abrufbar – die Webseite des Lokals erlaubt keinen automatischen Abruf.",
-    "2026-12-11": "Nicht abrufbar – die Webseite des Lokals erlaubt keinen automatischen Abruf."
+    "2026-12-14": "Nicht abrufbar – die Webseite des Lokals erlaubt keinen automatischen Abruf.",
+    "2026-12-15": "Nicht abrufbar – die Webseite des Lokals erlaubt keinen automatischen Abruf.",
+    "2026-12-16": "Nicht abrufbar – die Webseite des Lokals erlaubt keinen automatischen Abruf.",
+    "2026-12-17": "Nicht abrufbar – die Webseite des Lokals erlaubt keinen automatischen Abruf.",
+    "2026-12-18": "Nicht abrufbar – die Webseite des Lokals erlaubt keinen automatischen Abruf."
    },
    "import": {
     "state": "not_allowed",
@@ -1556,9 +1422,20 @@
    ],
    "brandColor": "#1f7a6d",
    "days": {
-    "2026-12-07": [],
-    "2026-12-08": [],
-    "2026-12-09": [
+    "2026-12-14": [],
+    "2026-12-15": [
+     {
+      "name": "Sabzipolo – Korianderreis, wahlweise mit Lachs- oder Zanderfilet & Salat",
+      "price": 17.0,
+      "description": "Tagesspezialität (jeden Dienstag)"
+     },
+     {
+      "name": "Kabab Kubideh – Faschierter Spieß aus Lamm- & Rindfleisch, serviert mit Reis & Salat",
+      "price": 15.9,
+      "description": "Tagesspezialität (jeden Dienstag)"
+     }
+    ],
+    "2026-12-16": [
      {
       "name": "Mahiche Baghalipolo – In einer Kurkuma-Essenz gekochte Lammstelze mit Dillspitzenreis & dicken Bohnen",
       "price": 23.0,
@@ -1570,7 +1447,7 @@
       "description": "Tagesspezialität (jeden Mittwoch)"
      }
     ],
-    "2026-12-10": [
+    "2026-12-17": [
      {
       "name": "Shish Kabab – Zarter Lammrücken vom Grill, serviert mit Basmati-Reis & Salat",
       "price": 16.5,
@@ -1582,7 +1459,7 @@
       "description": "Tagesspezialität (jeden Donnerstag)"
      }
     ],
-    "2026-12-11": [
+    "2026-12-18": [
      {
       "name": "Sereschk-Polo – Zarte Hühnerkeule, serviert mit Berberitzen-Reis & Salat",
       "price": 15.9,
@@ -1596,8 +1473,7 @@
     ]
    },
    "emptyNotes": {
-    "2026-12-07": "Montag Ruhetag.",
-    "2026-12-08": "Feiertag (Mariä Empfängnis) – kein Mittagsmenü angegeben."
+    "2026-12-14": "Montag Ruhetag."
    },
    "import": {
     "state": "ok",
@@ -1622,9 +1498,8 @@
    ],
    "brandColor": "#d9822b",
    "days": {
-    "2026-12-07": [],
-    "2026-12-08": [],
-    "2026-12-09": [
+    "2026-12-14": [],
+    "2026-12-15": [
      {
       "name": "Chicken Curry mit Reis",
       "price": 10.9,
@@ -1646,7 +1521,7 @@
       "included_soup": "Tagessuppe"
      }
     ],
-    "2026-12-10": [
+    "2026-12-16": [
      {
       "name": "Chicken Curry mit Reis",
       "price": 10.9,
@@ -1668,7 +1543,29 @@
       "included_soup": "Tagessuppe"
      }
     ],
-    "2026-12-11": [
+    "2026-12-17": [
+     {
+      "name": "Chicken Curry mit Reis",
+      "price": 10.9,
+      "included_soup": "Tagessuppe"
+     },
+     {
+      "name": "Mix Veg Curry mit Reis oder Nan",
+      "price": 10.9,
+      "included_soup": "Tagessuppe"
+     },
+     {
+      "name": "Thali vegetarisch / vegan mit Reis",
+      "price": 11.9,
+      "included_soup": "Tagessuppe"
+     },
+     {
+      "name": "Thali mix mit Nan",
+      "price": 11.9,
+      "included_soup": "Tagessuppe"
+     }
+    ],
+    "2026-12-18": [
      {
       "name": "Chicken Curry mit Reis",
       "price": 10.9,
@@ -1692,8 +1589,7 @@
     ]
    },
    "emptyNotes": {
-    "2026-12-07": "Montag Ruhetag.",
-    "2026-12-08": "Feiertag (Mariä Empfängnis) – kein Mittagsmenü angegeben."
+    "2026-12-14": "Montag Ruhetag."
    },
    "import": {
     "state": "ok",
@@ -1716,7 +1612,7 @@
    ],
    "brandColor": "#3b6e8f",
    "days": {
-    "2026-12-07": [
+    "2026-12-14": [
      {
       "name": "Bulgogi Beef",
       "price": 10.5,
@@ -1803,8 +1699,7 @@
       "description": "Miso Suppe, pikante Suppe oder Mini-Frühlingsrollen inklusive"
      }
     ],
-    "2026-12-08": [],
-    "2026-12-09": [
+    "2026-12-15": [
      {
       "name": "Bulgogi Beef",
       "price": 10.5,
@@ -1891,7 +1786,7 @@
       "description": "Miso Suppe, pikante Suppe oder Mini-Frühlingsrollen inklusive"
      }
     ],
-    "2026-12-10": [
+    "2026-12-16": [
      {
       "name": "Bulgogi Beef",
       "price": 10.5,
@@ -1978,7 +1873,94 @@
       "description": "Miso Suppe, pikante Suppe oder Mini-Frühlingsrollen inklusive"
      }
     ],
-    "2026-12-11": [
+    "2026-12-17": [
+     {
+      "name": "Bulgogi Beef",
+      "price": 10.5,
+      "description": "Miso Suppe, pikante Suppe oder Mini-Frühlingsrollen inklusive"
+     },
+     {
+      "name": "Lachs Teriyaki",
+      "price": 10.5,
+      "description": "Miso Suppe, pikante Suppe oder Mini-Frühlingsrollen inklusive"
+     },
+     {
+      "name": "Curry Gemüse mit Tofu",
+      "price": 9.5,
+      "description": "Miso Suppe, pikante Suppe oder Mini-Frühlingsrollen inklusive"
+     },
+     {
+      "name": "Curry Chicken",
+      "price": 10.5,
+      "description": "Miso Suppe, pikante Suppe oder Mini-Frühlingsrollen inklusive"
+     },
+     {
+      "name": "Chili Chicken",
+      "price": 10.5,
+      "description": "Miso Suppe, pikante Suppe oder Mini-Frühlingsrollen inklusive"
+     },
+     {
+      "name": "Tofu Teriyaki",
+      "price": 9.5,
+      "description": "Miso Suppe, pikante Suppe oder Mini-Frühlingsrollen inklusive"
+     },
+     {
+      "name": "Ente Teriyaki",
+      "price": 10.8,
+      "description": "Miso Suppe, pikante Suppe oder Mini-Frühlingsrollen inklusive"
+     },
+     {
+      "name": "Cashew Nuts Beef",
+      "price": 10.8,
+      "description": "Miso Suppe, pikante Suppe oder Mini-Frühlingsrollen inklusive"
+     },
+     {
+      "name": "Wok Gemüse",
+      "price": 9.5,
+      "description": "Miso Suppe, pikante Suppe oder Mini-Frühlingsrollen inklusive"
+     },
+     {
+      "name": "Gebratene Nudeln mit Gemüse",
+      "price": 9.5,
+      "description": "Miso Suppe, pikante Suppe oder Mini-Frühlingsrollen inklusive"
+     },
+     {
+      "name": "Gebratene Nudeln mit Hühnerbrust",
+      "price": 10.5,
+      "description": "Miso Suppe, pikante Suppe oder Mini-Frühlingsrollen inklusive"
+     },
+     {
+      "name": "Gebratene Nudeln mit knuspriger Entenbrust",
+      "price": 10.8,
+      "description": "Miso Suppe, pikante Suppe oder Mini-Frühlingsrollen inklusive"
+     },
+     {
+      "name": "Gebratener Reis mit Gemüse",
+      "price": 9.5,
+      "description": "Miso Suppe, pikante Suppe oder Mini-Frühlingsrollen inklusive"
+     },
+     {
+      "name": "Gebratener Reis mit Hühnerbrust",
+      "price": 10.5,
+      "description": "Miso Suppe, pikante Suppe oder Mini-Frühlingsrollen inklusive"
+     },
+     {
+      "name": "Gebratener Reis mit knuspriger Entenbrust",
+      "price": 10.8,
+      "description": "Miso Suppe, pikante Suppe oder Mini-Frühlingsrollen inklusive"
+     },
+     {
+      "name": "Sake Sushi Menü (6 Sushi, 3 Maki)",
+      "price": 10.5,
+      "description": "Miso Suppe, pikante Suppe oder Mini-Frühlingsrollen inklusive"
+     },
+     {
+      "name": "Maki Menü (18 Stk.)",
+      "price": 10.5,
+      "description": "Miso Suppe, pikante Suppe oder Mini-Frühlingsrollen inklusive"
+     }
+    ],
+    "2026-12-18": [
      {
       "name": "Bulgogi Beef",
       "price": 10.5,
@@ -2066,9 +2048,6 @@
      }
     ]
    },
-   "emptyNotes": {
-    "2026-12-08": "Feiertag (Mariä Empfängnis) – kein Mittagsmenü angegeben."
-   },
    "import": {
     "state": "ok",
     "message": "",
@@ -2078,5 +2057,5 @@
    }
   }
  ],
- "updatedAt": "2026-12-10T23:38:47+01:00"
+ "updatedAt": "2026-12-12T00:27:20+01:00"
 }
