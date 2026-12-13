@@ -5,6 +5,11 @@ nach Wochentagen. Ein Weihnachtsgeschenk der Abteilung Strategie & Innovation (S
 
 Seite (nur mit Passwort): https://mittag-josefstadt.marco-752.workers.dev
 
+**Stand 13.12.2026: pausiert.** Die Seite bleibt hinter dem Passwort auf ihrem letzten veröffentlichten Stand.
+Die automatische Veröffentlichung beim Worker ist nicht eingerichtet (Secrets fehlen). Der Workflow
+„Mittagsmenüs aktualisieren“ ist noch aktiv und speichert nur `menus.json` im Repository; abschalten unter
+Actions → Workflow → „Disable workflow“. Nichts wurde gelöscht.
+
 ## So funktioniert es
 
 - `app.html` – die Seite. Sie lädt bei jedem Aufruf `menus.json`.
