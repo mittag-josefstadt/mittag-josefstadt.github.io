@@ -79,15 +79,15 @@
    "days": {
     "2026-12-14": [
      {
-      "name": "Spinat-Emmentaler-Gnocchi garniert mit Rucola sowie Granat- und Pinienkernen",
+      "name": "Vegane Linsen-Bällchen in Curry-Tomaten-Sauce dazu Reis",
       "price": 14.5,
-      "included_soup": "Tomatencremesuppe mit Mozzarella",
+      "included_soup": "Gemüsesuppe",
       "description": "Menü 1"
      },
      {
-      "name": "Hühnergyros Bowl mit gegrilltes Hühnerfleisch, Tzatziki, Cobansalat, Rotkrautsalat und Jasminreis garniert mit Wasabi-Mayo",
+      "name": "Asiatisches Hühnergericht mit Fisolen und Brokkoli dazu Reis",
       "price": 15.5,
-      "included_soup": "Tomatencremesuppe mit Mozzarella",
+      "included_soup": "Gemüsesuppe",
       "description": "Menü 2"
      },
      {
@@ -118,15 +118,15 @@
     ],
     "2026-12-15": [
      {
-      "name": "Rote Rüben Couscouspfanne mit Kräutern, gegrilltem Fetakäse, Babyspinat und Pinienkernen",
+      "name": "Austernpilz Gyros dazu Reis, Rote Rüben-Hummus und Rotkrautsalat",
       "price": 14.5,
-      "included_soup": "Pastinakencremesuppe",
+      "included_soup": "Käse-Suppe mit Kräutern und Sonnenblumenkernen",
       "description": "Menü 1"
      },
      {
-      "name": "Köftespieße mit Kartoffeln und Cherrytomaten dazu Reis und Coleslaw",
+      "name": "Faschierte Bällchen mit Tomatensauce und Süßkartoffelpüree in Hummusnest",
       "price": 15.5,
-      "included_soup": "Pastinakencremesuppe",
+      "included_soup": "Käse-Suppe mit Kräutern und Sonnenblumenkernen",
       "description": "Menü 2"
      },
      {
@@ -157,15 +157,15 @@
     ],
     "2026-12-16": [
      {
-      "name": "Grüne Linsen-Melanzani-Auflauf überbacken mit veganem Käse dazu Reis und Avocado-Kidneybohnen-Dip",
+      "name": "Grüne Linsen-Melanzani-Lasagne überbacken mit Käse dazu grüner Salat",
       "price": 14.5,
-      "included_soup": "Süßkartoffel-Kürbis-Suppe",
+      "included_soup": "Kohlrabicremesuppe",
       "description": "Menü 1"
      },
      {
-      "name": "Huhn Stroganoff mit Pilzen dazu Reis",
+      "name": "Cevapcici dazu Reis, Schopskasalat und Ajvardip",
       "price": 15.5,
-      "included_soup": "Süßkartoffel-Kürbis-Suppe",
+      "included_soup": "Kohlrabicremesuppe",
       "description": "Menü 2"
      },
      {
@@ -196,15 +196,15 @@
     ],
     "2026-12-17": [
      {
-      "name": "\"Sebzeli Sulu Fasulye\": Türkischer Fisolen-Gemüse-Eintopf dazu Reis und Joghurt",
+      "name": "Rote Rüben- Bulgurpfanne mit geriebenem Feta und Pinienkernen",
       "price": 14.5,
-      "included_soup": "Zucchinicremesuppe",
+      "included_soup": "Linsensuppe",
       "description": "Menü 1"
      },
      {
-      "name": "Hühnerschnitzel paniert mit Mandeln dazu Kartoffeln und Preiselbeersauce",
+      "name": "Levantinischer Burger mit Bio-Rinderfaschiertem, Ziegenkäse und Feigen-Orangen-Marmelade dazu Pommes und Ketchup",
       "price": 15.5,
-      "included_soup": "Zucchinicremesuppe",
+      "included_soup": "Linsensuppe",
       "description": "Menü 2"
      },
      {
@@ -235,15 +235,15 @@
     ],
     "2026-12-18": [
      {
-      "name": "Kaspressknödel dazu Gurken-Joghurt-Dip und Blattsalat",
+      "name": "Tofu Bowl: Marinierter Bio Tofu, Jasminreis,gebratene Austernpilz, Rote Rüben Hummus, Edemame, Cobansalat, Rotkrautsalat, Jungzwiebel garniert mit Zwiebelsauce",
       "price": 14.5,
-      "included_soup": "Marokkanische Gemüsesuppe",
+      "included_soup": "Rucolaschaumsuppe",
       "description": "Menü 1"
      },
      {
-      "name": "Gebackenes Dorschfilet in Mohnpanier dazu Kartoffelsalat",
+      "name": "Knusprig gebackener Fisch dazu Radieschenremoulade und Kartoffeln",
       "price": 16.9,
-      "included_soup": "Marokkanische Gemüsesuppe",
+      "included_soup": "Rucolaschaumsuppe",
       "description": "Menü 2"
      },
      {
@@ -273,13 +273,13 @@
      }
     ]
    },
-   "menuHint": "Die Karte auf der Webseite hat kein Datum. Sie hat sich am 7.12. geändert und ist damit die Karte dieser Woche.",
+   "menuHint": "Die Karte auf der Webseite hat kein Datum. Sie hat sich am 15.12. geändert und ist damit die Karte dieser Woche.",
    "menuHintState": "current",
    "import": {
     "state": "ok",
     "message": "",
-    "fingerprint": "c1677a1bf207f15e",
-    "first_seen": "2026-12-07",
+    "fingerprint": "f5e7b4a4fea6adcf",
+    "first_seen": "2026-12-15",
     "changed": true
    }
   },
@@ -297,15 +297,112 @@
    ],
    "brandColor": "#c8102e",
    "days": {
-    "2026-12-14": [],
-    "2026-12-15": [],
-    "2026-12-16": [],
-    "2026-12-17": [],
-    "2026-12-18": []
+    "2026-12-14": [
+     {
+      "name": "Gemüsecremesuppe mit Joseph Brot",
+      "price": 4.3
+     },
+     {
+      "name": "Heurigenstelze mit Krautsalat",
+      "price": 10.3
+     },
+     {
+      "name": "Topfen-Marillen-Strudel",
+      "price": 3.6
+     }
+    ],
+    "2026-12-15": [
+     {
+      "name": "Kürbiscremesuppe mit Joseph Brot",
+      "price": 4.3
+     },
+     {
+      "name": "Schweinsbraten mit Gabelkraut & Serviettenknödel",
+      "price": 8.9
+     },
+     {
+      "name": "Kalbsgulasch mit Butternockerl",
+      "price": 9.6
+     },
+     {
+      "name": "Gebackener Karfiol mit Petersilerdäpfel & Sauce Tartare",
+      "price": 8.6
+     },
+     {
+      "name": "Topfen-Marillen-Strudel",
+      "price": 3.6
+     }
+    ],
+    "2026-12-16": [
+     {
+      "name": "Steinpilzcremesuppe mit Joseph Brot",
+      "price": 4.3
+     },
+     {
+      "name": "Krautroulade mit Paradeissauce & Petersilerdäpfel",
+      "price": 8.9
+     },
+     {
+      "name": "Wildschweinragout mit Erdäpfelknödel",
+      "price": 8.9
+     },
+     {
+      "name": "Hühnerkeule gebraten mit Rosmarinerdäpfel & Blattsalat",
+      "price": 7.6
+     },
+     {
+      "name": "Altwiener Backfleisch mit Preiselbeeren & Petersilerdäpfel",
+      "price": 9.5
+     },
+     {
+      "name": "Topfen-Marillen-Strudel",
+      "price": 3.6
+     }
+    ],
+    "2026-12-17": [
+     {
+      "name": "Karotten-Ingwer-Suppe mit Joseph Brot",
+      "price": 4.3
+     },
+     {
+      "name": "Vanillerostbraten mit Braterdäpfel",
+      "price": 9.6
+     },
+     {
+      "name": "Linsengemüse mit Frankfurter & Semmel",
+      "price": 7.3
+     },
+     {
+      "name": "Rindsgulasch mit Nockerl",
+      "price": 8.8
+     },
+     {
+      "name": "Topfen-Marillen-Strudel",
+      "price": 3.6
+     }
+    ],
+    "2026-12-18": [
+     {
+      "name": "Rindsuppe mit Leberknödel",
+      "price": 3.9
+     },
+     {
+      "name": "Gebackene ausgelöste Hühnerkeule mit Erdäpfel-Vogerlsalat",
+      "price": 8.7
+     },
+     {
+      "name": "Gebackener Kabeljau mit Sauce Tartare & Petersilerdäpfel",
+      "price": 9.9
+     },
+     {
+      "name": "Buchteln mit Marillenmarmelade & Vanillesauce 2 Stück",
+      "price": 6.5
+     }
+    ]
    },
    "import": {
-    "state": "not_published",
-    "message": "Radatz zeigt die Woche ab 2026-12-07"
+    "state": "ok",
+    "message": ""
    }
   },
   {
@@ -324,14 +421,101 @@
    "brandColor": "#34495e",
    "days": {
     "2026-12-14": [],
-    "2026-12-15": [],
-    "2026-12-16": [],
-    "2026-12-17": [],
-    "2026-12-18": []
+    "2026-12-15": [
+     {
+      "name": "Gegrillte Schweins-Schnitzeln mit Reis und Pilzrahmsauce",
+      "price": 10.5,
+      "description": "Mittagsmenü · Vorspeise (Tagessuppe oder Salat) + 2,50 €"
+     },
+     {
+      "name": "Kürbis-Pilz-Strudel auf Salat mit Limetten-Dip",
+      "price": 11.9,
+      "description": "Wochenteller I"
+     },
+     {
+      "name": "Souvlaki vom Bio-Huhn mit Braterdäpfeln und Tzatziki",
+      "price": 12.9,
+      "description": "Wochenteller II"
+     },
+     {
+      "name": "Boeuf stroganoff mit Baby-Braterdäpfeln",
+      "price": 13.9,
+      "description": "Wochenteller II"
+     }
+    ],
+    "2026-12-16": [
+     {
+      "name": "Mexikanischer Chicken-Wrap mit Paprika, Sauersauce und Pommes",
+      "price": 10.5,
+      "description": "Mittagsmenü · Vorspeise (Tagessuppe oder Salat) + 2,50 €"
+     },
+     {
+      "name": "Kürbis-Pilz-Strudel auf Salat mit Limetten-Dip",
+      "price": 11.9,
+      "description": "Wochenteller I"
+     },
+     {
+      "name": "Souvlaki vom Bio-Huhn mit Braterdäpfeln und Tzatziki",
+      "price": 12.9,
+      "description": "Wochenteller II"
+     },
+     {
+      "name": "Boeuf stroganoff mit Baby-Braterdäpfeln",
+      "price": 13.9,
+      "description": "Wochenteller II"
+     }
+    ],
+    "2026-12-17": [
+     {
+      "name": "Zucchini-Kürbis-Gröstl mit Spiegelei und Schnittlauchsauce",
+      "price": 10.5,
+      "description": "Mittagsmenü · Vorspeise (Tagessuppe oder Salat) + 2,50 €"
+     },
+     {
+      "name": "Kürbis-Pilz-Strudel auf Salat mit Limetten-Dip",
+      "price": 11.9,
+      "description": "Wochenteller I"
+     },
+     {
+      "name": "Souvlaki vom Bio-Huhn mit Braterdäpfeln und Tzatziki",
+      "price": 12.9,
+      "description": "Wochenteller II"
+     },
+     {
+      "name": "Boeuf stroganoff mit Baby-Braterdäpfeln",
+      "price": 13.9,
+      "description": "Wochenteller II"
+     }
+    ],
+    "2026-12-18": [
+     {
+      "name": "Geb. Seelachs mit Erdäpfelsalat",
+      "price": 10.5,
+      "description": "Mittagsmenü · Vorspeise (Tagessuppe oder Salat) + 2,50 €"
+     },
+     {
+      "name": "Kürbis-Pilz-Strudel auf Salat mit Limetten-Dip",
+      "price": 11.9,
+      "description": "Wochenteller I"
+     },
+     {
+      "name": "Souvlaki vom Bio-Huhn mit Braterdäpfeln und Tzatziki",
+      "price": 12.9,
+      "description": "Wochenteller II"
+     },
+     {
+      "name": "Boeuf stroganoff mit Baby-Braterdäpfeln",
+      "price": 13.9,
+      "description": "Wochenteller II"
+     }
+    ]
+   },
+   "emptyNotes": {
+    "2026-12-14": "Ruhetag."
    },
    "import": {
-    "state": "not_published",
-    "message": "Marks zeigt 2026-12-07 bis 2026-12-11"
+    "state": "ok",
+    "message": ""
    }
   },
   {
@@ -421,15 +605,176 @@
    ],
    "brandColor": "#2e8b57",
    "days": {
-    "2026-12-14": [],
-    "2026-12-15": [],
-    "2026-12-16": [],
-    "2026-12-17": [],
-    "2026-12-18": []
+    "2026-12-14": [
+     {
+      "name": "Gnocchi Auflauf mit Zucchini, Beinschinken und Mozzarella",
+      "price": 14.9,
+      "included_soup": "Tagessuppe",
+      "description": "Mittagsmenü"
+     },
+     {
+      "name": "Spaghetti in Pesto Sauce mit Rucola und Grana",
+      "price": 13.9,
+      "description": "Wochenkarte"
+     },
+     {
+      "name": "Geschnetzeltes Hühnerfilet in Ananas-Käse-Sauce dazu Kartoffeln",
+      "price": 17.9,
+      "description": "Wochenkarte"
+     },
+     {
+      "name": "Penne Arrabbiata mit Speck, Melanzani, Kapern und Oliven",
+      "price": 16.9,
+      "description": "Wochenkarte"
+     },
+     {
+      "name": "Spaghetti Aglio e Olio mit Prosciutto und Grana",
+      "price": 16.9,
+      "description": "Weitere Empfehlung der Woche"
+     },
+     {
+      "name": "Penne mit Spinat und Shrimps",
+      "price": 26.9,
+      "description": "Weitere Empfehlung der Woche"
+     },
+     {
+      "name": "Gemüse-Curryreis mit Tomaten, Rucola und Schafskäse",
+      "price": 16.9,
+      "description": "Weitere Empfehlung der Woche"
+     }
+    ],
+    "2026-12-15": [
+     {
+      "name": "Spaghetti in Pesto Sauce mit Rucola und Grana",
+      "price": 13.9,
+      "description": "Wochenkarte"
+     },
+     {
+      "name": "Geschnetzeltes Hühnerfilet in Ananas-Käse-Sauce dazu Kartoffeln",
+      "price": 17.9,
+      "description": "Wochenkarte"
+     },
+     {
+      "name": "Penne Arrabbiata mit Speck, Melanzani, Kapern und Oliven",
+      "price": 16.9,
+      "description": "Wochenkarte"
+     },
+     {
+      "name": "Spaghetti Aglio e Olio mit Prosciutto und Grana",
+      "price": 16.9,
+      "description": "Weitere Empfehlung der Woche"
+     },
+     {
+      "name": "Penne mit Spinat und Shrimps",
+      "price": 26.9,
+      "description": "Weitere Empfehlung der Woche"
+     },
+     {
+      "name": "Gemüse-Curryreis mit Tomaten, Rucola und Schafskäse",
+      "price": 16.9,
+      "description": "Weitere Empfehlung der Woche"
+     }
+    ],
+    "2026-12-16": [
+     {
+      "name": "Spaghetti in Pesto Sauce mit Rucola und Grana",
+      "price": 13.9,
+      "description": "Wochenkarte"
+     },
+     {
+      "name": "Geschnetzeltes Hühnerfilet in Ananas-Käse-Sauce dazu Kartoffeln",
+      "price": 17.9,
+      "description": "Wochenkarte"
+     },
+     {
+      "name": "Penne Arrabbiata mit Speck, Melanzani, Kapern und Oliven",
+      "price": 16.9,
+      "description": "Wochenkarte"
+     },
+     {
+      "name": "Spaghetti Aglio e Olio mit Prosciutto und Grana",
+      "price": 16.9,
+      "description": "Weitere Empfehlung der Woche"
+     },
+     {
+      "name": "Penne mit Spinat und Shrimps",
+      "price": 26.9,
+      "description": "Weitere Empfehlung der Woche"
+     },
+     {
+      "name": "Gemüse-Curryreis mit Tomaten, Rucola und Schafskäse",
+      "price": 16.9,
+      "description": "Weitere Empfehlung der Woche"
+     }
+    ],
+    "2026-12-17": [
+     {
+      "name": "Spaghetti in Pesto Sauce mit Rucola und Grana",
+      "price": 13.9,
+      "description": "Wochenkarte"
+     },
+     {
+      "name": "Geschnetzeltes Hühnerfilet in Ananas-Käse-Sauce dazu Kartoffeln",
+      "price": 17.9,
+      "description": "Wochenkarte"
+     },
+     {
+      "name": "Penne Arrabbiata mit Speck, Melanzani, Kapern und Oliven",
+      "price": 16.9,
+      "description": "Wochenkarte"
+     },
+     {
+      "name": "Spaghetti Aglio e Olio mit Prosciutto und Grana",
+      "price": 16.9,
+      "description": "Weitere Empfehlung der Woche"
+     },
+     {
+      "name": "Penne mit Spinat und Shrimps",
+      "price": 26.9,
+      "description": "Weitere Empfehlung der Woche"
+     },
+     {
+      "name": "Gemüse-Curryreis mit Tomaten, Rucola und Schafskäse",
+      "price": 16.9,
+      "description": "Weitere Empfehlung der Woche"
+     }
+    ],
+    "2026-12-18": [
+     {
+      "name": "Spaghetti in Pesto Sauce mit Rucola und Grana",
+      "price": 13.9,
+      "description": "Wochenkarte"
+     },
+     {
+      "name": "Geschnetzeltes Hühnerfilet in Ananas-Käse-Sauce dazu Kartoffeln",
+      "price": 17.9,
+      "description": "Wochenkarte"
+     },
+     {
+      "name": "Penne Arrabbiata mit Speck, Melanzani, Kapern und Oliven",
+      "price": 16.9,
+      "description": "Wochenkarte"
+     },
+     {
+      "name": "Spaghetti Aglio e Olio mit Prosciutto und Grana",
+      "price": 16.9,
+      "description": "Weitere Empfehlung der Woche"
+     },
+     {
+      "name": "Penne mit Spinat und Shrimps",
+      "price": 26.9,
+      "description": "Weitere Empfehlung der Woche"
+     },
+     {
+      "name": "Gemüse-Curryreis mit Tomaten, Rucola und Schafskäse",
+      "price": 16.9,
+      "description": "Weitere Empfehlung der Woche"
+     }
+    ]
    },
    "import": {
-    "state": "not_published",
-    "message": "Lana zeigt die Woche 2026-12-07 bis 2026-12-11"
+    "state": "ok",
+    "message": ""
    }
   },
   {
@@ -445,15 +790,100 @@
    ],
    "brandColor": "#7a8f3a",
    "days": {
-    "2026-12-14": [],
-    "2026-12-15": [],
-    "2026-12-16": [],
-    "2026-12-17": [],
-    "2026-12-18": []
+    "2026-12-14": [
+     {
+      "name": "Geschmorte Soja-Linsen mit Champignons, Kürbis, Einkorn und Salat",
+      "price": 12.3,
+      "included_soup": "Rote Rüben-Kokos Suppe",
+      "description": "Tagesspeise"
+     },
+     {
+      "name": "Weihnachts-Curry mit Karotten, roten Linsen, Karfiol, Reis, Orangen und Gewürznüssen",
+      "price": 11.3,
+      "description": "Eintopf der Woche · klein 7,50 €"
+     },
+     {
+      "name": "Winter-Panzanella mit geröstetem Brot, Blattsalat, Orangen, Bratäpfeln, karamellisierten Walnüssen und Parmesan (optional)",
+      "price": 11.3,
+      "description": "Salat der Woche · klein 7,50 €"
+     }
+    ],
+    "2026-12-15": [
+     {
+      "name": "Parmesan-Polenta Ecken mit Lauch-weiße Bohnen Ragout und Salat",
+      "price": 12.3,
+      "included_soup": "Kartoffel-Steinpilz Suppe",
+      "description": "Tagesspeise"
+     },
+     {
+      "name": "Weihnachts-Curry mit Karotten, roten Linsen, Karfiol, Reis, Orangen und Gewürznüssen",
+      "price": 11.3,
+      "description": "Eintopf der Woche · klein 7,50 €"
+     },
+     {
+      "name": "Winter-Panzanella mit geröstetem Brot, Blattsalat, Orangen, Bratäpfeln, karamellisierten Walnüssen und Parmesan (optional)",
+      "price": 11.3,
+      "description": "Salat der Woche · klein 7,50 €"
+     }
+    ],
+    "2026-12-16": [
+     {
+      "name": "Buchweizen-Palatschinken mit Rotkraut-Kürbis-Feta Füllung und Salat",
+      "price": 12.3,
+      "included_soup": "Griechische Linsensuppe",
+      "description": "Tagesspeise"
+     },
+     {
+      "name": "Weihnachts-Curry mit Karotten, roten Linsen, Karfiol, Reis, Orangen und Gewürznüssen",
+      "price": 11.3,
+      "description": "Eintopf der Woche · klein 7,50 €"
+     },
+     {
+      "name": "Winter-Panzanella mit geröstetem Brot, Blattsalat, Orangen, Bratäpfeln, karamellisierten Walnüssen und Parmesan (optional)",
+      "price": 11.3,
+      "description": "Salat der Woche · klein 7,50 €"
+     }
+    ],
+    "2026-12-17": [
+     {
+      "name": "Kichererbsen-Tahina Pasta mit Tomaten, Babyspinat und Salat",
+      "price": 12.3,
+      "included_soup": "Brokkoli-Kartoffel Suppe",
+      "description": "Tagesspeise"
+     },
+     {
+      "name": "Weihnachts-Curry mit Karotten, roten Linsen, Karfiol, Reis, Orangen und Gewürznüssen",
+      "price": 11.3,
+      "description": "Eintopf der Woche · klein 7,50 €"
+     },
+     {
+      "name": "Winter-Panzanella mit geröstetem Brot, Blattsalat, Orangen, Bratäpfeln, karamellisierten Walnüssen und Parmesan (optional)",
+      "price": 11.3,
+      "description": "Salat der Woche · klein 7,50 €"
+     }
+    ],
+    "2026-12-18": [
+     {
+      "name": "Süßkartoffel-Rote Rüben Crumble mit Äpfeln, Käsemischung und Salat",
+      "price": 12.3,
+      "included_soup": "Krautsuppe mit Pilzen und Sauerrahm (opt. v gf)",
+      "description": "Tagesspeise"
+     },
+     {
+      "name": "Weihnachts-Curry mit Karotten, roten Linsen, Karfiol, Reis, Orangen und Gewürznüssen",
+      "price": 11.3,
+      "description": "Eintopf der Woche · klein 7,50 €"
+     },
+     {
+      "name": "Winter-Panzanella mit geröstetem Brot, Blattsalat, Orangen, Bratäpfeln, karamellisierten Walnüssen und Parmesan (optional)",
+      "price": 11.3,
+      "description": "Salat der Woche · klein 7,50 €"
+     }
+    ]
    },
    "import": {
-    "state": "not_published",
-    "message": "ditta zeigt die Woche ab 2026-12-07"
+    "state": "ok",
+    "message": ""
    }
   },
   {
@@ -2057,5 +2487,5 @@
    }
   }
  ],
- "updatedAt": "2026-12-12T00:27:20+01:00"
+ "updatedAt": "2026-12-15T02:37:01+01:00"
 }
