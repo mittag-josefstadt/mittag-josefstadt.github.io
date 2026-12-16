@@ -313,16 +313,12 @@
     ],
     "2026-12-15": [
      {
-      "name": "Kürbiscremesuppe mit Joseph Brot",
-      "price": 4.3
+      "name": "Heurigenstelze mit Krautsalat",
+      "price": 10.3
      },
      {
-      "name": "Schweinsbraten mit Gabelkraut & Serviettenknödel",
-      "price": 8.9
-     },
-     {
-      "name": "Kalbsgulasch mit Butternockerl",
-      "price": 9.6
+      "name": "Gebackenes Schweinsschnitzel mit Erdäpfelsalat",
+      "price": 8.5
      },
      {
       "name": "Gebackener Karfiol mit Petersilerdäpfel & Sauce Tartare",
@@ -644,6 +640,12 @@
      }
     ],
     "2026-12-15": [
+     {
+      "name": "Penne Arrabbiata mit Speck und Schafskäse",
+      "price": 14.9,
+      "included_soup": "Tagessuppe",
+      "description": "Mittagsmenü"
+     },
      {
       "name": "Spaghetti in Pesto Sauce mit Rucola und Grana",
       "price": 13.9,
@@ -1684,108 +1686,108 @@
     "2026-12-14": [],
     "2026-12-15": [
      {
-      "name": "Tofu-steak mit Wokgemüse",
+      "name": "Räuterseitling-Risotto mit Curry",
       "price": 11.6,
       "description": "Mittagskarte · Tagessuppe oder Grünsalat inklusive"
      },
      {
-      "name": "Maishähnchen mit Gemüse in Rot-curry Sauce (leicht scharf)",
+      "name": "Gongbao Maishähnchen mit Erdnüsse (leicht scharf)",
       "price": 12.8,
       "description": "Mittagskarte · Tagessuppe oder Grünsalat inklusive"
      },
      {
-      "name": "Ente auf Hausnudeln mit Gemüse (leicht scharf)",
+      "name": "Entenstreifen mit Basilukum und Gemüse (leicht scharf)",
       "price": 12.9,
       "description": "Mittagskarte · Tagessuppe oder Grünsalat inklusive"
      },
      {
-      "name": "Calamari mit Gemüse und Kimchi (leciht scharf)",
+      "name": "Meersfrüchte mit Hausnudeln und Gemüse (leciht scharf)",
       "price": 13.4,
       "description": "Mittagskarte · Tagessuppe oder Grünsalat inklusive"
      },
      {
-      "name": "Wadschinken mit Süßkartoffel-nudeln (leicht scharf)",
+      "name": "Beiried mit Brokkoli in Austern-Sauce",
       "price": 13.2,
       "description": "Mittagskarte · Tagessuppe oder Grünsalat inklusive"
      }
     ],
     "2026-12-16": [
      {
-      "name": "Tofu-steak mit Wokgemüse",
+      "name": "Räuterseitling-Risotto mit Curry",
       "price": 11.6,
       "description": "Mittagskarte · Tagessuppe oder Grünsalat inklusive"
      },
      {
-      "name": "Maishähnchen mit Gemüse in Rot-curry Sauce (leicht scharf)",
+      "name": "Gongbao Maishähnchen mit Erdnüsse (leicht scharf)",
       "price": 12.8,
       "description": "Mittagskarte · Tagessuppe oder Grünsalat inklusive"
      },
      {
-      "name": "Ente auf Hausnudeln mit Gemüse (leicht scharf)",
+      "name": "Entenstreifen mit Basilukum und Gemüse (leicht scharf)",
       "price": 12.9,
       "description": "Mittagskarte · Tagessuppe oder Grünsalat inklusive"
      },
      {
-      "name": "Calamari mit Gemüse und Kimchi (leciht scharf)",
+      "name": "Meersfrüchte mit Hausnudeln und Gemüse (leciht scharf)",
       "price": 13.4,
       "description": "Mittagskarte · Tagessuppe oder Grünsalat inklusive"
      },
      {
-      "name": "Wadschinken mit Süßkartoffel-nudeln (leicht scharf)",
+      "name": "Beiried mit Brokkoli in Austern-Sauce",
       "price": 13.2,
       "description": "Mittagskarte · Tagessuppe oder Grünsalat inklusive"
      }
     ],
     "2026-12-17": [
      {
-      "name": "Tofu-steak mit Wokgemüse",
+      "name": "Räuterseitling-Risotto mit Curry",
       "price": 11.6,
       "description": "Mittagskarte · Tagessuppe oder Grünsalat inklusive"
      },
      {
-      "name": "Maishähnchen mit Gemüse in Rot-curry Sauce (leicht scharf)",
+      "name": "Gongbao Maishähnchen mit Erdnüsse (leicht scharf)",
       "price": 12.8,
       "description": "Mittagskarte · Tagessuppe oder Grünsalat inklusive"
      },
      {
-      "name": "Ente auf Hausnudeln mit Gemüse (leicht scharf)",
+      "name": "Entenstreifen mit Basilukum und Gemüse (leicht scharf)",
       "price": 12.9,
       "description": "Mittagskarte · Tagessuppe oder Grünsalat inklusive"
      },
      {
-      "name": "Calamari mit Gemüse und Kimchi (leciht scharf)",
+      "name": "Meersfrüchte mit Hausnudeln und Gemüse (leciht scharf)",
       "price": 13.4,
       "description": "Mittagskarte · Tagessuppe oder Grünsalat inklusive"
      },
      {
-      "name": "Wadschinken mit Süßkartoffel-nudeln (leicht scharf)",
+      "name": "Beiried mit Brokkoli in Austern-Sauce",
       "price": 13.2,
       "description": "Mittagskarte · Tagessuppe oder Grünsalat inklusive"
      }
     ],
     "2026-12-18": [
      {
-      "name": "Tofu-steak mit Wokgemüse",
+      "name": "Räuterseitling-Risotto mit Curry",
       "price": 11.6,
       "description": "Mittagskarte · Tagessuppe oder Grünsalat inklusive"
      },
      {
-      "name": "Maishähnchen mit Gemüse in Rot-curry Sauce (leicht scharf)",
+      "name": "Gongbao Maishähnchen mit Erdnüsse (leicht scharf)",
       "price": 12.8,
       "description": "Mittagskarte · Tagessuppe oder Grünsalat inklusive"
      },
      {
-      "name": "Ente auf Hausnudeln mit Gemüse (leicht scharf)",
+      "name": "Entenstreifen mit Basilukum und Gemüse (leicht scharf)",
       "price": 12.9,
       "description": "Mittagskarte · Tagessuppe oder Grünsalat inklusive"
      },
      {
-      "name": "Calamari mit Gemüse und Kimchi (leciht scharf)",
+      "name": "Meersfrüchte mit Hausnudeln und Gemüse (leciht scharf)",
       "price": 13.4,
       "description": "Mittagskarte · Tagessuppe oder Grünsalat inklusive"
      },
      {
-      "name": "Wadschinken mit Süßkartoffel-nudeln (leicht scharf)",
+      "name": "Beiried mit Brokkoli in Austern-Sauce",
       "price": 13.2,
       "description": "Mittagskarte · Tagessuppe oder Grünsalat inklusive"
      }
@@ -1797,9 +1799,9 @@
    "import": {
     "state": "ok",
     "message": "",
-    "fingerprint": "b3190c34891f1b4b",
-    "first_seen": "2026-12-02",
-    "changed": false
+    "fingerprint": "0b2bcb6ae68e4bdb",
+    "first_seen": "2026-12-16",
+    "changed": true
    }
   },
   {
@@ -2479,13 +2481,13 @@
     ]
    },
    "import": {
-    "state": "ok",
-    "message": "",
+    "state": "error",
+    "message": "ReadTimeout: HTTPSConnectionPool(host='www.lin8.at', port=443): Read timed out. (read timeout=40)",
     "fingerprint": "12441a417884834a",
     "first_seen": "2026-12-02",
     "changed": false
    }
   }
  ],
- "updatedAt": "2026-12-15T02:37:01+01:00"
+ "updatedAt": "2026-12-16T03:17:55+01:00"
 }
