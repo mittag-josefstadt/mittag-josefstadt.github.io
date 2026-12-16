@@ -331,19 +331,15 @@
     ],
     "2026-12-16": [
      {
-      "name": "Steinpilzcremesuppe mit Joseph Brot",
-      "price": 4.3
-     },
-     {
-      "name": "Krautroulade mit Paradeissauce & Petersilerdäpfel",
-      "price": 8.9
+      "name": "Paradeiscremesuppe",
+      "price": 3.9
      },
      {
       "name": "Wildschweinragout mit Erdäpfelknödel",
       "price": 8.9
      },
      {
-      "name": "Hühnerkeule gebraten mit Rosmarinerdäpfel & Blattsalat",
+      "name": "Gebratene Hühnerkeule mit Risi-Bisi & Blattsalat",
       "price": 7.6
      },
      {
@@ -678,6 +674,12 @@
      }
     ],
     "2026-12-16": [
+     {
+      "name": "Eintopf mit Bohnn Faschiertem Grmüse",
+      "price": 15.9,
+      "included_soup": "Tagessuppe",
+      "description": "Mittagsmenü"
+     },
      {
       "name": "Spaghetti in Pesto Sauce mit Rucola und Grana",
       "price": 13.9,
@@ -2481,13 +2483,13 @@
     ]
    },
    "import": {
-    "state": "error",
-    "message": "ReadTimeout: HTTPSConnectionPool(host='www.lin8.at', port=443): Read timed out. (read timeout=40)",
+    "state": "ok",
+    "message": "",
     "fingerprint": "12441a417884834a",
     "first_seen": "2026-12-02",
     "changed": false
    }
   }
  ],
- "updatedAt": "2026-12-16T03:17:55+01:00"
+ "updatedAt": "2026-12-16T18:12:46+01:00"
 }
