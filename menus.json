@@ -369,6 +369,10 @@
       "price": 8.8
      },
      {
+      "name": "Altwiener Backfleisch mit Preiselbeeren & Petersilerdäpfel",
+      "price": 9.5
+     },
+     {
       "name": "Topfen-Marillen-Strudel",
       "price": 3.6
      }
@@ -420,7 +424,7 @@
       "description": "Mittagsmenü · Vorspeise (Tagessuppe oder Salat) + 2,50 €"
      },
      {
-      "name": "Kürbis-Pilz-Strudel auf Salat mit Limetten-Dip",
+      "name": "Eiernockerln",
       "price": 11.9,
       "description": "Wochenteller I"
      },
@@ -442,7 +446,7 @@
       "description": "Mittagsmenü · Vorspeise (Tagessuppe oder Salat) + 2,50 €"
      },
      {
-      "name": "Kürbis-Pilz-Strudel auf Salat mit Limetten-Dip",
+      "name": "Eiernockerln",
       "price": 11.9,
       "description": "Wochenteller I"
      },
@@ -464,7 +468,7 @@
       "description": "Mittagsmenü · Vorspeise (Tagessuppe oder Salat) + 2,50 €"
      },
      {
-      "name": "Kürbis-Pilz-Strudel auf Salat mit Limetten-Dip",
+      "name": "Eiernockerln",
       "price": 11.9,
       "description": "Wochenteller I"
      },
@@ -486,7 +490,7 @@
       "description": "Mittagsmenü · Vorspeise (Tagessuppe oder Salat) + 2,50 €"
      },
      {
-      "name": "Kürbis-Pilz-Strudel auf Salat mit Limetten-Dip",
+      "name": "Eiernockerln",
       "price": 11.9,
       "description": "Wochenteller I"
      },
@@ -712,6 +716,12 @@
      }
     ],
     "2026-12-17": [
+     {
+      "name": "Geröstete Rinderleber mit Äpfeln, Zwiebeln dazu Kartoffeln",
+      "price": 15.9,
+      "included_soup": "Tagessuppe",
+      "description": "Mittagsmenü"
+     },
      {
       "name": "Spaghetti in Pesto Sauce mit Rucola und Grana",
       "price": 13.9,
@@ -2491,5 +2501,5 @@
    }
   }
  ],
- "updatedAt": "2026-12-16T18:12:46+01:00"
+ "updatedAt": "2026-12-17T13:59:43+01:00"
 }
