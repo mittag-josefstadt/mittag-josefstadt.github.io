@@ -383,16 +383,20 @@
       "price": 3.9
      },
      {
-      "name": "Gebackene ausgelöste Hühnerkeule mit Erdäpfel-Vogerlsalat",
-      "price": 8.7
+      "name": "Altwiener Backfleisch mit Preiselbeeren & Petersilerdäpfel",
+      "price": 9.5
      },
      {
       "name": "Gebackener Kabeljau mit Sauce Tartare & Petersilerdäpfel",
       "price": 9.9
      },
      {
-      "name": "Buchteln mit Marillenmarmelade & Vanillesauce 2 Stück",
-      "price": 6.5
+      "name": "Vanillerostbraten mit Braterdäpfel",
+      "price": 9.6
+     },
+     {
+      "name": "Gebackene ausgelöste Hühnerkeule mit Erdäpfel-Vogerlsalat",
+      "price": 8.7
      }
     ]
    },
@@ -485,7 +489,7 @@
     ],
     "2026-12-18": [
      {
-      "name": "Geb. Seelachs mit Erdäpfelsalat",
+      "name": "Geb. Seelachs mit Erdäpfel-Mayo-Salat",
       "price": 10.5,
       "description": "Mittagsmenü · Vorspeise (Tagessuppe oder Salat) + 2,50 €"
      },
@@ -754,6 +758,12 @@
      }
     ],
     "2026-12-18": [
+     {
+      "name": "Tilapiafilets mit Senf-Kruste dazu Duftreis",
+      "price": 16.9,
+      "included_soup": "Tagessuppe",
+      "description": "Mittagsmenü"
+     },
      {
       "name": "Spaghetti in Pesto Sauce mit Rucola und Grana",
       "price": 13.9,
@@ -2501,5 +2511,5 @@
    }
   }
  ],
- "updatedAt": "2026-12-17T13:59:43+01:00"
+ "updatedAt": "2026-12-18T13:42:12+01:00"
 }
