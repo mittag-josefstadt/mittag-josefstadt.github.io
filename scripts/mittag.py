@@ -327,6 +327,9 @@ def parse_marks(text, monday):
 
 
 WESTPOL_DAY = re.compile(r"(.+?)\s+-\s+€\s*(\d+,\d{2})\s*")
+# Hinweise statt Tageskarte (Feiertag, Weihnachten, Winterpause): der Tag bleibt leer, nicht die ganze Woche.
+HOLIDAY_NOTICE = re.compile(r"\b(?:geschlossen|feiertag|ruhetag|betriebsurlaub|winterpause|heiligabend|christtag|"
+                            r"frohe\s+(?:festtage|feiertage|weihnachten)|schöne\s+feiertage)\b", re.I)
 
 
 def parse_westpol(text, monday):
@@ -357,6 +360,10 @@ def parse_westpol(text, monday):
     days = {}
     for index, name in enumerate(DAY_NAMES):
         text_of_day = w.clean(" ".join(blocks[name]))
+        if HOLIDAY_NOTICE.search(text_of_day):
+            # 21.12.2026: Am 24./25.12. stand statt Suppe und Menüs "Wir wünschen frohe Festtage! / Heiligabend (24.12.)
+            # - geschlossen" (mit den üblichen Preisen). Das sperrte die ganze Woche; ein geschlossener Tag bleibt leer.
+            continue
         soup, _, rest = text_of_day.partition(" - Dazu ")
         found = WESTPOL_DAY.findall(rest)
         if not soup or len(found) < 2:
@@ -364,6 +371,8 @@ def parse_westpol(text, monday):
         days[(monday + timedelta(days=index)).isoformat()] = [
             w.dish(dish_name, euro(value), included_soup=soup, description=f"Menü {number}")
             for number, (dish_name, value) in enumerate(found, start=1)] + [dict(bowl) for bowl in bowls]
+    if len(days) < 3:
+        raise ValueError("Westpol: zu wenige Tage sicher gelesen")
     return days
 
 
@@ -527,8 +536,18 @@ def parse_ditta(text, monday):
               w.dish(dish_text(block("SALAT", "WOCHE")), weekly_large, description=f"Salat der Woche · klein {weekly_small:.2f} €".replace(".", ","))]
     days = {}
     names = ("MONTAG", "DIENSTAG", "MITTWOCH", "DONNERSTAG", "FREITAG")
+    # 21.12.2026: Kurzwoche "MITTAG 21.12.-22.12." nur mit Montag und Dienstag, danach "Wir machen von 23.12.-6.1.
+    # Winterpause!" – der Leser suchte "MITTWOCH" und brach ab (StopIteration). Fehlende Tage bleiben leer; ein Tag
+    # endet an der nächsten vorhandenen Tagesüberschrift oder bei "Suppe klein"; Pausen-/Grußzeilen sind kein Gericht.
+    present = [n for n in names if any(r.upper().startswith(n) for r in rows)]
+    end_date = w.near_date(int(period.group(3)), int(period.group(4)), monday)
+    expected = min(5, max(1, (end_date - start).days + 1))
     for index, name in enumerate(names):
-        lines = block(name, names[index + 1] if index < 4 else "SUPPE KLEIN")
+        if name not in present:
+            continue
+        later = [n for n in present if names.index(n) > index]
+        lines = block(name, later[0] if later else "SUPPE KLEIN")
+        lines = [l for l in lines if not HOLIDAY_NOTICE.search(l) and not re.search(r"freuen uns|wir machen", l, re.I)]
         soup = strip_codes(lines[0]) if lines and re.search(r"suppe", lines[0], re.I) else ""
         main = dish_text(lines[1:] if soup else lines)
         if len(main) < 4:
@@ -539,7 +558,7 @@ def parse_ditta(text, monday):
             continue
         days[(monday + timedelta(days=index)).isoformat()] = [
             w.dish(main, daily, included_soup=soup, description="Tagesspeise")] + [dict(x) for x in weekly]
-    if len(days) < 3:
+    if len(days) < min(3, expected):
         raise ValueError("ditta: Tagesspeisen nicht sicher gelesen")
     return days
 
