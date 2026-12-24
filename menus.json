@@ -158,8 +158,8 @@
     "2026-12-25": "Feiertag (Christtag) – kein Mittagsmenü angegeben."
    },
    "import": {
-    "state": "ok",
-    "message": ""
+    "state": "error",
+    "message": "ConnectTimeout: HTTPSConnectionPool(host='www.radatz.at', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.radatz.at', port=443) at 0x7fcad2b01ee0>, 'Connection to www.radatz.at"
    }
   },
   {
@@ -277,8 +277,8 @@
     "2026-12-25": "Feiertag (Christtag) – kein Mittagsmenü angegeben."
    },
    "import": {
-    "state": "ok",
-    "message": ""
+    "state": "error",
+    "message": "ConnectTimeout: HTTPSConnectionPool(host='www.froemmel.at', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.froemmel.at', port=443) at 0x7fcad281faa0>, 'Connection to www.froem"
    }
   },
   {
@@ -429,8 +429,8 @@
     "2026-12-25": "Feiertag (Christtag) – kein Mittagsmenü angegeben."
    },
    "import": {
-    "state": "ok",
-    "message": ""
+    "state": "error",
+    "message": "ValueError: Lana: Tagesmenü nicht sicher gelesen"
    }
   },
   {
@@ -457,7 +457,7 @@
    },
    "import": {
     "state": "error",
-    "message": "StopIteration: "
+    "message": "ConnectTimeout: HTTPSConnectionPool(host='ditta.at', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='ditta.at', port=443) at 0x7fcad284f410>, 'Connection to ditta.at timed out. (co"
    }
   },
   {
@@ -1189,8 +1189,8 @@
     "2026-12-25": "Feiertag (Christtag) – kein Mittagsmenü angegeben."
    },
    "import": {
-    "state": "ok",
-    "message": "",
+    "state": "error",
+    "message": "ConnectTimeout: HTTPSConnectionPool(host='www.chilipfeffer.at', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chilipfeffer.at', port=443) at 0x7fcacf91a240>, 'Connection to w",
     "fingerprint": "0b2bcb6ae68e4bdb",
     "first_seen": "2026-12-16",
     "changed": true
@@ -1768,5 +1768,5 @@
    }
   }
  ],
- "updatedAt": "2026-12-23T14:45:23+01:00"
+ "updatedAt": "2026-12-24T14:50:51+01:00"
 }
