@@ -219,6 +219,23 @@ def titled(text):
 # Leser
 # ---------------------------------------------------------------------------
 
+CLOSED_PERIOD = re.compile(r"\bvon\s+(\d{1,2})\.(\d{1,2})\.(?:\d{2,4})?\s+bis\s+(?:einschließlich\s+)?"
+                           r"(\d{1,2})\.(\d{1,2})\.(?:\d{2,4})?\s+geschlossen\b", re.I)
+
+
+def closed_notes(text, monday):
+    """Hinweise je Tag dieser Woche aus "von 24.12.26 bis einschließlich 10.01.2027 geschlossen"."""
+    found = CLOSED_PERIOD.search(joined(text))
+    if not found:
+        return {}
+    first = w.near_date(int(found.group(1)), int(found.group(2)), monday)
+    last = w.near_date(int(found.group(3)), int(found.group(4)), first) if first else None
+    if not last or last < first:
+        return {}
+    return {day.isoformat(): f"Laut Webseite bis {last.day}.{last.month}.{last.year} geschlossen."
+            for day in w.week_dates(monday) if first <= day <= last}
+
+
 def parse_lana_week(text, monday):
     """Wochenkarte: "Mo bis Fr: 29.11- 04.12." (Startdatum manchmal der Sonntag), darunter "Gericht 13,90"."""
     rows = rows_between(text, r"^Mo\w*\.?\s*bis\s*Fr", r"^Informationen über Zutaten")
@@ -808,7 +825,7 @@ def html(get, key):
     return w.html_text(get(SOURCES[key]))
 
 
-def read(identifier, monday, get):
+def read(identifier, monday, get, today=None):
     """(Tage, Hinweise je Tag) eines Lokals für die gesuchte Woche."""
     if identifier == "kantine":
         return kantine_days(monday)
@@ -816,17 +833,26 @@ def read(identifier, monday, get):
         return parse_westpol(html(get, "westpol"), monday), {}
     if identifier == "lana":
         # Wochenkarte und Tagesmenü unabhängig: Ist die eine noch alt oder nicht lesbar, gilt die andere trotzdem.
-        days, problems = {}, []
+        # 24.12.2026: Statt der Karten stand auf beiden Seiten nur "von 24.12.26 bis einschließlich 10.01.2027
+        # geschlossen". Diese Tage bleiben mit Hinweis leer, auch wenn daneben noch eine Karte steht.
+        days, problems, closed = {}, [], {}
         for key, reader in (("lana", parse_lana_week), ("lana-tag", parse_lana_day)):
             try:
-                for day, rows in reader(html(get, key), monday).items():
+                text = html(get, key)
+                closed.update(closed_notes(text, monday))
+                for day, rows in reader(text, monday).items():
                     days[day] = (rows + days.get(day, [])) if key == "lana-tag" else days.get(day, []) + rows
             except Exception as error:
                 problems.append(error)
                 print(f"Lana ({key}): {error}", flush=True)
+        days = {day: rows for day, rows in days.items() if day not in closed}
         if not days:
-            raise problems[0] if all(isinstance(e, NotThisWeek) for e in problems) else problems[-1]
-        return days, {}
+            reason = problems[0] if all(isinstance(e, NotThisWeek) for e in problems) else problems[-1]
+            # Eine Schließzeit erklärt die fehlende Karte nur, wenn ab heute kein offener Tag der Woche übrig ist.
+            open_days = [day for day in w.week_dates(monday) if day.isoformat() not in closed and day >= (today or monday)]
+            if not closed or open_days:
+                raise reason
+        return days, closed
     if identifier == "marks":
         return parse_marks(html(get, "marks"), monday)
     if identifier == "chilipfeffer":
@@ -879,8 +905,10 @@ def build(previous, monday, now, get=w.http_get):
         record = {key: value for key, value in (old.get("import") or {}).items() if key in ("fingerprint", "first_seen", "changed")}
         state, message, days, notes, extra = "ok", "", {}, {}, {}
         try:
-            days, notes = read(identifier, monday, get)
+            days, notes = read(identifier, monday, get, today)
             days = plausible(days, monday)
+            if identifier == "lana" and same_week and notes and not days:  # Betriebsferien: offene Tage davor behalten
+                days = {day: rows for day, rows in (old.get("days") or {}).items() if rows and day not in notes}
             if identifier == "lana" and same_week:  # Tagesmenüs vergangener Tage dieser Woche behalten
                 for day, rows in (old.get("days") or {}).items():
                     daily = [row for row in rows if row.get("description") == "Mittagsmenü"]
