@@ -1,5 +1,6 @@
 """Import (mittag.py): Leser an echten Karten vom 2.12.2026, Karte ohne Datum, Kantine, Feiertage."""
 import json
+import re
 import unittest
 from datetime import date, datetime, timedelta
 from pathlib import Path
@@ -109,6 +110,24 @@ class NearbyReaders(unittest.TestCase):
         self.assertEqual((days["2026-12-07"][0]["name"], days["2026-12-07"][0]["price"], days["2026-12-07"][0]["included_soup"]),
                          ("Rote Rüben-Laibchen mit weißer Bohnen-Feta Creme und Salat", 12.3, "Karottensuppe mit Tahina"))
         self.assertFalse(any("feiertag" in r["name"].casefold() for rows in days.values() for r in rows))
+
+    def test_ditta_short_week_before_winter_break(self):
+        # 21.12.2026: "MITTAG 21.12.-22.12.", nur Montag und Dienstag, dann "Winterpause" (StopIteration im Leser).
+        monday = date(2026, 12, 21)
+        days = wien.parse_ditta(read("ditta-2026-12-21.txt"), monday)
+        self.assertEqual(sorted(days), ["2026-12-21", "2026-12-22"])
+        self.assertEqual((days["2026-12-22"][0]["name"], days["2026-12-22"][0]["price"], days["2026-12-22"][0]["included_soup"]),
+                         ("Kartoffel-Wirsing Strudel mit Tofu und Orangen-Granatapfel Salat", 12.3, "Süßkartoffel-Rote Rüben Suppe"))
+        self.assertFalse(any(re.search(r"pause|feiertage", r["name"], re.I) for rows in days.values() for r in rows))
+
+    def test_westpol_closed_christmas_days_stay_empty(self):
+        # 21.12.2026: Do/Fr nur "Wir wünschen frohe Festtage!", "Heiligabend (24.12.) - geschlossen", "Christtag ... geschlossen".
+        monday = date(2026, 12, 21)
+        days = wien.parse_westpol(read("westpol-2026-12-21.txt"), monday)
+        self.assertEqual(sorted(days), ["2026-12-21", "2026-12-22", "2026-12-23"])
+        self.assertEqual([(r["name"][:20], r["price"]) for r in days["2026-12-23"][:2]],
+                         [("Dolma: Paprika gefül", 14.5), ("Gegrilltes Hühnerfil", 15.5)])
+        self.assertEqual(days["2026-12-23"][0]["included_soup"], "Rucolaschaumsuppe (vegan)")
 
     def test_radatz_branch_week_without_saturday(self):
         days = wien.parse_radatz(read("radatz-2026-12-02.txt"), MONDAY)
