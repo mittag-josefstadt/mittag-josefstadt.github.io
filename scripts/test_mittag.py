@@ -26,6 +26,30 @@ class Readers(unittest.TestCase):
         with self.assertRaises(wien.NotThisWeek):
             wien.parse_lana_week(read("lana-woche-2026-11-30.txt"), MONDAY + timedelta(days=7))
 
+    def test_lana_closed_over_christmas(self):
+        # 24.12.2026: beide Seiten zeigten nur "von 24.12.26 bis einschließlich 10.01.2027 geschlossen".
+        pages = {wien.SOURCES["lana"]: read("lana-woche-2026-12-24-geschlossen.txt"),
+                 wien.SOURCES["lana-tag"]: read("lana-tag-2026-12-24-geschlossen.txt")}
+        get = lambda url: pages[url].encode("utf-8")
+        week = date(2026, 12, 21)
+        days, notes = wien.read("lana", week, get, date(2026, 12, 24))
+        self.assertEqual((days, sorted(notes)), ({}, ["2026-12-24", "2026-12-25"]))
+        self.assertEqual(notes["2026-12-24"], "Laut Webseite bis 10.1.2027 geschlossen.")
+        for monday in (date(2026, 12, 28), date(2027, 1, 4)):
+            self.assertEqual(len(wien.read("lana", monday, get, monday)[1]), 5)
+        # Offener Tag ohne lesbare Karte und die Woche nach den Ferien bleiben ein Fehler.
+        with self.assertRaises(ValueError):
+            wien.read("lana", week, get, date(2026, 12, 23))
+        with self.assertRaises(ValueError):
+            wien.read("lana", date(2027, 1, 11), get, date(2027, 1, 11))
+
+    def test_lana_card_next_to_a_closing_notice_skips_the_closed_days(self):
+        card = read("lana-woche-2026-11-30.txt") + "\nWir haben von 3.12. bis 4.12. geschlossen."
+        pages = {wien.SOURCES["lana"]: card, wien.SOURCES["lana-tag"]: read("lana-tag-2026-12-02.txt")}
+        days, notes = wien.read("lana", MONDAY, lambda url: pages[url].encode("utf-8"), MONDAY)
+        self.assertEqual(sorted(days), ["2026-11-30", "2026-12-01", "2026-12-02"])
+        self.assertEqual(sorted(notes), ["2026-12-03", "2026-12-04"])
+
     def test_lana_daily_menu_with_soup(self):
         days = wien.parse_lana_day(read("lana-tag-2026-12-02.txt"), MONDAY)
         self.assertEqual(list(days), ["2026-12-02"])
