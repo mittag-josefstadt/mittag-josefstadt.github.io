@@ -3,12 +3,12 @@
 Die Mittagsangebote der ÖHV Kantine und der Lokale im Umkreis von rund fünf Gehminuten – auf einer Seite,
 nach Wochentagen. Ein Weihnachtsgeschenk der Abteilung Strategie & Innovation (STI).
 
-Seite (nur mit Passwort): https://mittag-josefstadt.marco-752.workers.dev
+Seite (derzeit abgeschaltet): https://mittag-josefstadt.marco-752.workers.dev
 
-**Stand 13.12.2026: pausiert.** Die Seite bleibt hinter dem Passwort auf ihrem letzten veröffentlichten Stand.
-Die automatische Veröffentlichung beim Worker ist nicht eingerichtet (Secrets fehlen). Der Workflow
-„Mittagsmenüs aktualisieren“ ist noch aktiv und speichert nur `menus.json` im Repository; abschalten unter
-Actions → Workflow → „Disable workflow“. Nichts wurde gelöscht.
+**Stand 26.12.2026: deaktiviert.** Die Adresse beim Worker ist abgeschaltet, die alte GitHub-Pages-Adresse zeigt nur
+einen Hinweis, der Workflow „Mittagsmenüs aktualisieren“ ist ausgeschaltet. Nichts wurde gelöscht.
+Wieder einschalten: Workflow aktivieren, bei Cloudflare die workers.dev-Adresse des Workers `mittag-josefstadt`
+aktivieren, `index.html` und `404.html` aus der Git-Historie zurückholen.
 
 ## So funktioniert es
 
